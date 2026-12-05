@@ -1,0 +1,151 @@
+concept_number,prefLabel_de,w3id_uri,uri_2021
+1,Fundstellen,https://w3id.org/rrln-cv/1,https://rrl.univie.ac.at/RRLN-CV-concept-1
+2,Geonamen,https://w3id.org/rrln-cv/2,https://rrl.univie.ac.at/RRLN-CV-concept-2
+3,nicht-archäologische Objekte,https://w3id.org/rrln-cv/3,https://rrl.univie.ac.at/RRLN-CV-concept-3
+4,Findlinge,https://w3id.org/rrln-cv/4,https://rrl.univie.ac.at/RRLN-CV-concept-4
+5,geologischer Aufschluss,https://w3id.org/rrln-cv/5,https://rrl.univie.ac.at/RRLN-CV-concept-5
+6,Funde,https://w3id.org/rrln-cv/6,https://rrl.univie.ac.at/RRLN-CV-concept-6
+7,Einzelfunde,https://w3id.org/rrln-cv/7,https://rrl.univie.ac.at/RRLN-CV-concept-7
+8,Depotfunde,https://w3id.org/rrln-cv/8,https://rrl.univie.ac.at/RRLN-CV-concept-8
+9,Glasdepots,https://w3id.org/rrln-cv/9,https://rrl.univie.ac.at/RRLN-CV-concept-9
+10,Keramikdepots,https://w3id.org/rrln-cv/10,https://rrl.univie.ac.at/RRLN-CV-concept-10
+11,Metalldepots,https://w3id.org/rrln-cv/11,https://rrl.univie.ac.at/RRLN-CV-concept-11
+12,Münzdepots,https://w3id.org/rrln-cv/12,https://rrl.univie.ac.at/RRLN-CV-concept-12
+13,Steindepots,https://w3id.org/rrln-cv/13,https://rrl.univie.ac.at/RRLN-CV-concept-13
+14,Metallfunde,https://w3id.org/rrln-cv/14,https://rrl.univie.ac.at/RRLN-CV-concept-14
+15,unidentifizierte Einzelfunde,https://w3id.org/rrln-cv/15,https://rrl.univie.ac.at/RRLN-CV-concept-15
+16,Befunde,https://w3id.org/rrln-cv/16,https://rrl.univie.ac.at/RRLN-CV-concept-16
+17,agrarwirtschaftliche Features,https://w3id.org/rrln-cv/17,https://rrl.univie.ac.at/RRLN-CV-concept-17
+18,Darren,https://w3id.org/rrln-cv/18,https://rrl.univie.ac.at/RRLN-CV-concept-18
+19,Gärten,https://w3id.org/rrln-cv/19,https://rrl.univie.ac.at/RRLN-CV-concept-19
+20,Meierein,https://w3id.org/rrln-cv/20,https://rrl.univie.ac.at/RRLN-CV-concept-20
+21,fortifikatorische Features,https://w3id.org/rrln-cv/21,https://rrl.univie.ac.at/RRLN-CV-concept-21
+22,Auxiliarkastelle,https://w3id.org/rrln-cv/22,https://rrl.univie.ac.at/RRLN-CV-concept-22
+23,Barrikaden,https://w3id.org/rrln-cv/23,https://rrl.univie.ac.at/RRLN-CV-concept-23
+24,Burgen,https://w3id.org/rrln-cv/24,https://rrl.univie.ac.at/RRLN-CV-concept-24
+25,burgi,https://w3id.org/rrln-cv/25,https://rrl.univie.ac.at/RRLN-CV-concept-25
+26,curtes,https://w3id.org/rrln-cv/26,https://rrl.univie.ac.at/RRLN-CV-concept-26
+27,Gräben (fortifikatorisch),https://w3id.org/rrln-cv/27,https://rrl.univie.ac.at/RRLN-CV-concept-27
+28,Kleinkastelle,https://w3id.org/rrln-cv/28,https://rrl.univie.ac.at/RRLN-CV-concept-28
+29,Kreisgrabenanlagen,https://w3id.org/rrln-cv/29,https://rrl.univie.ac.at/RRLN-CV-concept-29
+30,Marschlager,https://w3id.org/rrln-cv/30,https://rrl.univie.ac.at/RRLN-CV-concept-30
+31,Mauern,https://w3id.org/rrln-cv/31,https://rrl.univie.ac.at/RRLN-CV-concept-31
+32,Stadtmauern,https://w3id.org/rrln-cv/32,https://rrl.univie.ac.at/RRLN-CV-concept-32
+33,Toranlagen,https://w3id.org/rrln-cv/33,https://rrl.univie.ac.at/RRLN-CV-concept-33
+34,Türme,https://w3id.org/rrln-cv/34,https://rrl.univie.ac.at/RRLN-CV-concept-34
+35,Wälle,https://w3id.org/rrln-cv/35,https://rrl.univie.ac.at/RRLN-CV-concept-35
+36,Wasserburgen,https://w3id.org/rrln-cv/36,https://rrl.univie.ac.at/RRLN-CV-concept-36
+37,Wirtschaftshöfe,https://w3id.org/rrln-cv/37,https://rrl.univie.ac.at/RRLN-CV-concept-37
+38,Funerärstrukturen,https://w3id.org/rrln-cv/38,https://rrl.univie.ac.at/RRLN-CV-concept-38
+39,Bestattungsareale,https://w3id.org/rrln-cv/39,https://rrl.univie.ac.at/RRLN-CV-concept-39
+40,Friedhöfe,https://w3id.org/rrln-cv/40,https://rrl.univie.ac.at/RRLN-CV-concept-40
+41,Gräberfelder,https://w3id.org/rrln-cv/41,https://rrl.univie.ac.at/RRLN-CV-concept-41
+42,Inhumationen,https://w3id.org/rrln-cv/42,https://rrl.univie.ac.at/RRLN-CV-concept-42
+43,Hockerbestattungen,https://w3id.org/rrln-cv/43,https://rrl.univie.ac.at/RRLN-CV-concept-43
+44,Sargbestattungen,https://w3id.org/rrln-cv/44,https://rrl.univie.ac.at/RRLN-CV-concept-44
+45,Steinplattengräber,https://w3id.org/rrln-cv/45,https://rrl.univie.ac.at/RRLN-CV-concept-45
+46,Kremationen,https://w3id.org/rrln-cv/46,https://rrl.univie.ac.at/RRLN-CV-concept-46
+47,Brandgrubengräber,https://w3id.org/rrln-cv/47,https://rrl.univie.ac.at/RRLN-CV-concept-47
+48,Brandschüttungsgräber,https://w3id.org/rrln-cv/48,https://rrl.univie.ac.at/RRLN-CV-concept-48
+49,Erdbestattungen,https://w3id.org/rrln-cv/49,https://rrl.univie.ac.at/RRLN-CV-concept-49
+50,Tierbestattung,https://w3id.org/rrln-cv/50,https://rrl.univie.ac.at/RRLN-CV-concept-50
+51,Grabbauten,https://w3id.org/rrln-cv/51,https://rrl.univie.ac.at/RRLN-CV-concept-51
+52,Grabsteine,https://w3id.org/rrln-cv/52,https://rrl.univie.ac.at/RRLN-CV-concept-52
+53,Hügelgräber,https://w3id.org/rrln-cv/53,https://rrl.univie.ac.at/RRLN-CV-concept-53
+54,Karner,https://w3id.org/rrln-cv/54,https://rrl.univie.ac.at/RRLN-CV-concept-54
+55,Stelen,https://w3id.org/rrln-cv/55,https://rrl.univie.ac.at/RRLN-CV-concept-55
+56,industrielle Features,https://w3id.org/rrln-cv/56,https://rrl.univie.ac.at/RRLN-CV-concept-56
+57,Bergwerke,https://w3id.org/rrln-cv/57,https://rrl.univie.ac.at/RRLN-CV-concept-57
+58,Grafitminen,https://w3id.org/rrln-cv/58,https://rrl.univie.ac.at/RRLN-CV-concept-58
+59,Pingenfelder,https://w3id.org/rrln-cv/59,https://rrl.univie.ac.at/RRLN-CV-concept-59
+60,Steinbrüche,https://w3id.org/rrln-cv/60,https://rrl.univie.ac.at/RRLN-CV-concept-60
+61,Stollen,https://w3id.org/rrln-cv/61,https://rrl.univie.ac.at/RRLN-CV-concept-61
+62,Gießereien,https://w3id.org/rrln-cv/62,https://rrl.univie.ac.at/RRLN-CV-concept-62
+63,Glashütten,https://w3id.org/rrln-cv/63,https://rrl.univie.ac.at/RRLN-CV-concept-63
+64,Halden,https://w3id.org/rrln-cv/64,https://rrl.univie.ac.at/RRLN-CV-concept-64
+65,Kalkbrennöfen,https://w3id.org/rrln-cv/65,https://rrl.univie.ac.at/RRLN-CV-concept-65
+66,Kalkgruben,https://w3id.org/rrln-cv/66,https://rrl.univie.ac.at/RRLN-CV-concept-66
+67,Metallverarbeitung,https://w3id.org/rrln-cv/67,https://rrl.univie.ac.at/RRLN-CV-concept-67
+68,Mühlen,https://w3id.org/rrln-cv/68,https://rrl.univie.ac.at/RRLN-CV-concept-68
+69,Töpferöfen,https://w3id.org/rrln-cv/69,https://rrl.univie.ac.at/RRLN-CV-concept-69
+70,Ziegelöfen,https://w3id.org/rrln-cv/70,https://rrl.univie.ac.at/RRLN-CV-concept-70
+71,Webereien,https://w3id.org/rrln-cv/71,https://rrl.univie.ac.at/RRLN-CV-concept-71
+72,Schmieden,https://w3id.org/rrln-cv/72,https://rrl.univie.ac.at/RRLN-CV-concept-72
+73,Töpfereien,https://w3id.org/rrln-cv/73,https://rrl.univie.ac.at/RRLN-CV-concept-73
+74,Bruchgruben,https://w3id.org/rrln-cv/74,https://rrl.univie.ac.at/RRLN-CV-concept-74
+75,Werkstätten,https://w3id.org/rrln-cv/75,https://rrl.univie.ac.at/RRLN-CV-concept-75
+76,infrastrukturelle Features,https://w3id.org/rrln-cv/76,https://rrl.univie.ac.at/RRLN-CV-concept-76
+77,Abfalldeponien,https://w3id.org/rrln-cv/77,https://rrl.univie.ac.at/RRLN-CV-concept-77
+78,Schlackenfelder,https://w3id.org/rrln-cv/78,https://rrl.univie.ac.at/RRLN-CV-concept-78
+79,Brücken,https://w3id.org/rrln-cv/79,https://rrl.univie.ac.at/RRLN-CV-concept-79
+80,Grenzmarkierungen,https://w3id.org/rrln-cv/80,https://rrl.univie.ac.at/RRLN-CV-concept-80
+81,Häfen,https://w3id.org/rrln-cv/81,https://rrl.univie.ac.at/RRLN-CV-concept-81
+82,Mautstellen,https://w3id.org/rrln-cv/82,https://rrl.univie.ac.at/RRLN-CV-concept-82
+83,Meilensteine,https://w3id.org/rrln-cv/83,https://rrl.univie.ac.at/RRLN-CV-concept-83
+84,Öfen,https://w3id.org/rrln-cv/84,https://rrl.univie.ac.at/RRLN-CV-concept-84
+85,Backöfen,https://w3id.org/rrln-cv/85,https://rrl.univie.ac.at/RRLN-CV-concept-85
+86,Straßen,https://w3id.org/rrln-cv/86,https://rrl.univie.ac.at/RRLN-CV-concept-86
+87,Wege,https://w3id.org/rrln-cv/87,https://rrl.univie.ac.at/RRLN-CV-concept-87
+88,Wasserversorgung,https://w3id.org/rrln-cv/88,https://rrl.univie.ac.at/RRLN-CV-concept-88
+89,Brunnen,https://w3id.org/rrln-cv/89,https://rrl.univie.ac.at/RRLN-CV-concept-89
+90,Kanalisationen,https://w3id.org/rrln-cv/90,https://rrl.univie.ac.at/RRLN-CV-concept-90
+91,Wasserleitungen,https://w3id.org/rrln-cv/91,https://rrl.univie.ac.at/RRLN-CV-concept-91
+92,Zisternen,https://w3id.org/rrln-cv/92,https://rrl.univie.ac.at/RRLN-CV-concept-92
+93,Inschriftenträger,https://w3id.org/rrln-cv/93,https://rrl.univie.ac.at/RRLN-CV-concept-93
+94,militärische Features,https://w3id.org/rrln-cv/94,https://rrl.univie.ac.at/RRLN-CV-concept-94
+95,Kasernen,https://w3id.org/rrln-cv/95,https://rrl.univie.ac.at/RRLN-CV-concept-95
+96,Siedlungen,https://w3id.org/rrln-cv/96,https://rrl.univie.ac.at/RRLN-CV-concept-96
+97,Gebäude,https://w3id.org/rrln-cv/97,https://rrl.univie.ac.at/RRLN-CV-concept-97
+98,Badegebäude,https://w3id.org/rrln-cv/98,https://rrl.univie.ac.at/RRLN-CV-concept-98
+99,Keller,https://w3id.org/rrln-cv/99,https://rrl.univie.ac.at/RRLN-CV-concept-99
+100,Höhensiedlungen,https://w3id.org/rrln-cv/100,https://rrl.univie.ac.at/RRLN-CV-concept-100
+101,institutionelle Bauwerke,https://w3id.org/rrln-cv/101,https://rrl.univie.ac.at/RRLN-CV-concept-101
+102,Krankenhäuser,https://w3id.org/rrln-cv/102,https://rrl.univie.ac.at/RRLN-CV-concept-102
+103,Hospiz,https://w3id.org/rrln-cv/103,https://rrl.univie.ac.at/RRLN-CV-concept-103
+104,Konzentrationslager,https://w3id.org/rrln-cv/104,https://rrl.univie.ac.at/RRLN-CV-concept-104
+105,Kriegsgefangenenlager,https://w3id.org/rrln-cv/105,https://rrl.univie.ac.at/RRLN-CV-concept-105
+106,repräsentative Bauwerke,https://w3id.org/rrln-cv/106,https://rrl.univie.ac.at/RRLN-CV-concept-106
+107,Ansitze,https://w3id.org/rrln-cv/107,https://rrl.univie.ac.at/RRLN-CV-concept-107
+108,Anwesen,https://w3id.org/rrln-cv/108,https://rrl.univie.ac.at/RRLN-CV-concept-108
+109,Edelsitz,https://w3id.org/rrln-cv/109,https://rrl.univie.ac.at/RRLN-CV-concept-109
+110,Schlösser,https://w3id.org/rrln-cv/110,https://rrl.univie.ac.at/RRLN-CV-concept-110
+111,Ruinen,https://w3id.org/rrln-cv/111,https://rrl.univie.ac.at/RRLN-CV-concept-111
+112,rurale Siedlungen,https://w3id.org/rrln-cv/112,https://rrl.univie.ac.at/RRLN-CV-concept-112
+113,Bauernhöfe,https://w3id.org/rrln-cv/113,https://rrl.univie.ac.at/RRLN-CV-concept-113
+114,Dörfer,https://w3id.org/rrln-cv/114,https://rrl.univie.ac.at/RRLN-CV-concept-114
+115,Gasthöfe,https://w3id.org/rrln-cv/115,https://rrl.univie.ac.at/RRLN-CV-concept-115
+116,Gehöfte,https://w3id.org/rrln-cv/116,https://rrl.univie.ac.at/RRLN-CV-concept-116
+117,Märkte,https://w3id.org/rrln-cv/117,https://rrl.univie.ac.at/RRLN-CV-concept-117
+118,villae rusticae,https://w3id.org/rrln-cv/118,https://rrl.univie.ac.at/RRLN-CV-concept-118
+119,Wehrhöfe,https://w3id.org/rrln-cv/119,https://rrl.univie.ac.at/RRLN-CV-concept-119
+120,Winzerhöfe,https://w3id.org/rrln-cv/120,https://rrl.univie.ac.at/RRLN-CV-concept-120
+121,Unterstände,https://w3id.org/rrln-cv/121,https://rrl.univie.ac.at/RRLN-CV-concept-121
+122,Abris,https://w3id.org/rrln-cv/122,https://rrl.univie.ac.at/RRLN-CV-concept-122
+123,Freilandstationen,https://w3id.org/rrln-cv/123,https://rrl.univie.ac.at/RRLN-CV-concept-123
+124,Höhlen,https://w3id.org/rrln-cv/124,https://rrl.univie.ac.at/RRLN-CV-concept-124
+125,urbane Siedlungen,https://w3id.org/rrln-cv/125,https://rrl.univie.ac.at/RRLN-CV-concept-125
+126,municipia,https://w3id.org/rrln-cv/126,https://rrl.univie.ac.at/RRLN-CV-concept-126
+127,Städte,https://w3id.org/rrln-cv/127,https://rrl.univie.ac.at/RRLN-CV-concept-127
+128,Veranstaltungsbauten,https://w3id.org/rrln-cv/128,https://rrl.univie.ac.at/RRLN-CV-concept-128
+129,Amphitheater,https://w3id.org/rrln-cv/129,https://rrl.univie.ac.at/RRLN-CV-concept-129
+130,Viereckschanze,https://w3id.org/rrln-cv/130,https://rrl.univie.ac.at/RRLN-CV-concept-130
+131,Wüstungen,https://w3id.org/rrln-cv/131,https://rrl.univie.ac.at/RRLN-CV-concept-131
+132,sonstige Siedlungen,https://w3id.org/rrln-cv/132,https://rrl.univie.ac.at/RRLN-CV-concept-132
+133,sonstige Features,https://w3id.org/rrln-cv/133,https://rrl.univie.ac.at/RRLN-CV-concept-133
+134,Erdställe,https://w3id.org/rrln-cv/134,https://rrl.univie.ac.at/RRLN-CV-concept-134
+135,Gräben (sonstige),https://w3id.org/rrln-cv/135,https://rrl.univie.ac.at/RRLN-CV-concept-135
+136,Gruben,https://w3id.org/rrln-cv/136,https://rrl.univie.ac.at/RRLN-CV-concept-136
+137,offene Bereiche,https://w3id.org/rrln-cv/137,https://rrl.univie.ac.at/RRLN-CV-concept-137
+138,Vogeltennen,https://w3id.org/rrln-cv/138,https://rrl.univie.ac.at/RRLN-CV-concept-138
+139,Schlachtfelder,https://w3id.org/rrln-cv/139,https://rrl.univie.ac.at/RRLN-CV-concept-139
+140,Richtstätten,https://w3id.org/rrln-cv/140,https://rrl.univie.ac.at/RRLN-CV-concept-140
+141,Spolien,https://w3id.org/rrln-cv/141,https://rrl.univie.ac.at/RRLN-CV-concept-141
+142,Steinsetzungen,https://w3id.org/rrln-cv/142,https://rrl.univie.ac.at/RRLN-CV-concept-142
+143,zeremonielle Features,https://w3id.org/rrln-cv/143,https://rrl.univie.ac.at/RRLN-CV-concept-143
+144,Heiligtümer,https://w3id.org/rrln-cv/144,https://rrl.univie.ac.at/RRLN-CV-concept-144
+145,Kirchen,https://w3id.org/rrln-cv/145,https://rrl.univie.ac.at/RRLN-CV-concept-145
+146,Wehrkirchen,https://w3id.org/rrln-cv/146,https://rrl.univie.ac.at/RRLN-CV-concept-146
+147,Klöster,https://w3id.org/rrln-cv/147,https://rrl.univie.ac.at/RRLN-CV-concept-147
+148,Pfarrhöfe,https://w3id.org/rrln-cv/148,https://rrl.univie.ac.at/RRLN-CV-concept-148
+149,Schreine,https://w3id.org/rrln-cv/149,https://rrl.univie.ac.at/RRLN-CV-concept-149
+150,Bildstöcke,https://w3id.org/rrln-cv/150,https://rrl.univie.ac.at/RRLN-CV-concept-150

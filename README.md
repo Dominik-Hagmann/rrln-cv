@@ -18,7 +18,16 @@ The Turtle edition adjusts metadata for the vocabulary as a whole. It identifies
 
 ## Concept identifiers
 
-The browser displays the 2021 concept URIs and provides HTML and JSON-LD for each concept. For example, `https://rrl.univie.ac.at/RRLN-CV-concept-16` identifies *Befunde* in the April export. The original hostname was unavailable when this edition was prepared. Use the SkoHub browser to retrieve the record.
+The [identifier table](concept-identifiers.csv) lists every German preferred label alongside its April 2021 RDF identifier and its proposed w3id access URI. The w3id registration has been [submitted for review](https://github.com/perma-id/w3id.org/pull/7421). The redirects become available after w3id accepts and deploys the registration.
+
+| Concept | w3id access URI | Current SkoHub record |
+| --- | --- | --- |
+| Befunde | `https://w3id.org/rrln-cv/16` | [HTML](https://dominik-hagmann.github.io/rrln-cv/rrl.univie.ac.at/RRLN-CV-concept-16.html) · [JSON-LD](https://dominik-hagmann.github.io/rrln-cv/rrl.univie.ac.at/RRLN-CV-concept-16.jsonld) |
+| Brunnen | `https://w3id.org/rrln-cv/89` | [HTML](https://dominik-hagmann.github.io/rrln-cv/rrl.univie.ac.at/RRLN-CV-concept-89.html) · [JSON-LD](https://dominik-hagmann.github.io/rrln-cv/rrl.univie.ac.at/RRLN-CV-concept-89.jsonld) |
+
+The w3id links use the concept numbers from the April edition. Each number stays with its concept if a label changes. Retired numbers remain reserved. A browser request resolves to the concept’s HTML page. Request `application/ld+json` to retrieve its JSON-LD record. At the scheme URI, `https://w3id.org/rrln-cv/`, request `text/turtle` for the complete vocabulary.
+
+The Turtle and JSON-LD retain the 2021 identifiers. For example, the RDF identifier for *Befunde* is `https://rrl.univie.ac.at/RRLN-CV-concept-16`. The original hostname was unavailable when this edition was prepared.
 
 Earlier working exports assigned some numbers to different concepts. Use the April 2021 release or check the label and hierarchy before joining historical records by number. External links marked `skos:relatedMatch` express an associative mapping.
 
