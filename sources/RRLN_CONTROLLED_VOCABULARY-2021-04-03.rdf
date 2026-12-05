@@ -1,0 +1,1726 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+	xmlns:schema="http://schema.org/"
+	xmlns:pav="http://purl.org/pav/"
+	xmlns:owl="http://www.w3.org/2002/07/owl#"
+	xmlns:org="http://www.w3.org/ns/org#"
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+	xmlns:skosthes="http://purl.org/iso25964/skos-thes#"
+	xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+	xmlns:qb="http://purl.org/linked-data/cube#"
+	xmlns:dct="http://purl.org/dc/terms/"
+	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+	xmlns:sh="http://www.w3.org/ns/shacl#"
+	xmlns:vocab="https://rrl.univie.ac.at/RRLN-CV-"
+	xmlns:dcat="http://www.w3.org/ns/dcat#"
+	xmlns:prov="http://www.w3.org/ns/prov#"
+	xmlns:foaf="http://xmlns.com/foaf/0.1/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+	xmlns:skosxl="http://www.w3.org/2008/05/skos-xl#"
+	xmlns:euvoc="http://publications.europa.eu/ontology/euvoc#">
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+	<dct:title xml:lang="de">A controlled vocabulary of archaeological features in Austria for the PhD project Roman Rural Landscapes in Noricum (RRLN-CV)</dct:title>
+	<dct:description xml:lang="de">This controlled vocabulary is based on the database of archaeological features maintained by the Austrian Federeal Monuments Authority (Bundesdenkmalamt, BDA).</dct:description>
+	<license xmlns="cc:" rdf:resource="http://creativecommons.org/licenses/by/4.0"/>
+	<attributionURL xmlns="cc:" rdf:resource="https://rrl.univie.ac.at/forschung/rrln/"/>
+	<attributionName xmlns="cc:" xml:lang="de">Dominik Hagmann</attributionName>
+	<dct:spatial rdf:resource="http://www.geonames.org/2782113/republic-of-austria.html"/>
+	<dct:language rdf:resource="https://id.loc.gov/vocabulary/iso639-1/de.html"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<pav:createdOn xml:lang="de">2021-03-32T22:00:00+01:00</pav:createdOn>
+	<pav:lastUpdatedOn xml:lang="de">2021-03-32T22:00:00+01:01</pav:lastUpdatedOn>
+	<pav:version xml:lang="de">1.0.0</pav:version>
+	<skos:hasTopConcept rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-1"/>
+	<skos:hasTopConcept rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-2"/>
+	<skos:hasTopConcept rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-3"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-1">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Fundstellen</skos:prefLabel>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300000809"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300000809"/>
+	<skos:definition xml:lang="de">Derjenige Punkt im Untersuchungsraum, an dem ein archäologischer Fund oder Befund jeglicher Art (z.B. Münze, Artefaktfragment, Grube, Mauer etc.) vortet ist.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">E. Blake, Space, Spatiality, and Archaeology, in: L. Meskell – R. W. Preucel (Hrsg.), A Companion to Social Archaeology (Oxford 2007) 235 (230–254), https://doi.org/10.1002/9780470693605.ch10 (2021-01-09)</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-6"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-16"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+	<skos:topConceptOf rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-2">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Geonamen</skos:prefLabel>
+	<skos:altLabel xml:lang="de">Toponyme; Ortsnamen; Flurnamen</skos:altLabel>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q7884788"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q7884788"/>
+	<skos:definition xml:lang="de">Die namentliche Bezeichnung für einen bestimmten Punkt oder Bereich im Raum; vgl. E. Blake, Space, Spatiality, and Archaeology.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">L. Meskell – R. W. Preucel (Hrsg.), A Companion to Social Archaeology (Oxford 2007) 235 (230–254), https://doi.org/10.1002/9780470693605.ch10 (2021-01-09)</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+	<skos:topConceptOf rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-3">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">nicht-archäologische Objekte</skos:prefLabel>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q2221905"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q2221905"/>
+	<skos:definition xml:lang="de">Ein nicht-archäologischer Fund oder Befund an einer geografischen Position im Untersuchungsraum, die jedoch über eine historisch oder forschungsgeschichtliche Bedeutung verfügen.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">Bundesdenkmalamt (BDA), Leitfaden Inventarisation Archäologie, Version 1.1, 2020-09, 33, https://bda.gv.at/publikationen/standards-leitfaeden-richtlinien/ (2020-11-05)</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-4"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-5"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+	<skos:topConceptOf rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-4">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Findlinge</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-3"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q372934"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q372934"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-5">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">geologischer Aufschluss</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-3"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q531953"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q531953"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-6">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Funde</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-1"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300117126"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300117126"/>
+	<skos:definition xml:lang="de">Jegliches archäologisches und bewegliches Objekt, das direkt von Menschenhand geschaffen beziehungsweise modifiziert wurde oder mit menschlichen Aktivitäten in Verbindung gebracht werden kann.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">J. Balme, Artifacts, Overview, in: D. M. Pearsall (Hrsg.), Encyclopedia of Archaeology (San Diego 2008) 509 (508–517), https://doi.org/10.1016/B978-012373962-9.00026-1 (2019-01-04); C. Renfrew – P. G. Bahn, Archaeology. Theories, Methods and Practice 3(London 2000) 565</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-7"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-8"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-7">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Einzelfunde</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-6"/>
+	<skos:altLabel xml:lang="de">Streufunde</skos:altLabel>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/mda_obj/concepts/95070"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/mda_obj/concepts/95070"/>
+	<skos:definition xml:lang="de">Meistens zufällig, etwa im Rahmen von Agrar- oder Sondengeheraktivitäten, erfasste, einzelne oder mehrere, Funde, welche, abgesehen von einer Angabe zum Fundort, in der Regel ohne weitere Dokumentation aus dem archäologischen Befund entfernt und auf diese Weise dekontextualisiert wurden. Sie können Hinweis auf das Vorhandensein weiterer Funde und Befunde im Auffindungsbereich geben. Weiters zählen hierzu auf Streufunde, die, selten, aber nicht auszuschließen, ein Objekt markeieren, das durch zufälligen Verlust in vergangenen Zeiten in den archäologischen Kontext gelangte und als tatsächlich isoliertes Einzelobjekt aufgefunden werden.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">K. H. Jacob-Friesen, Grundfragen der Urgeschichtsforschung. Stand und Kritik der Forschung über Rassen, Völker und Kulturen in urgeschichtlicher Zeit, Veröffentlichungen der urgeschichtlichen Abteilung des Provinzial-Museums zu Hannover 1 (Hannover 1928), 92 f. https://doi.org/10.11588/DIGLIT.37608 (2021-03-15); M. K. H. Eggert, Prähistorische Archäologie. Konzepte und Methoden. Unter Mitarbeit von Nils Müller-Scheeßel und Stefanie Samida, UTB Archäologie 2092 4(Tübingen 2012) 54</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-14"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-15"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-8">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Depotfunde</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-6"/>
+	<skos:altLabel xml:lang="de">Hortfunde; Schatzfunde</skos:altLabel>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/mda_obj/concepts/97498"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/mda_obj/concepts/97498"/>
+	<skos:definition xml:lang="de">Aufgrund von verschiedenen Motivationen, z.B. zur Sicherung vor Fremdzugriff, gesammelt abgelegte Funde, die zeitlich wegen ihres Depositionsprozesses zusammengehörig sind und die aus einem stratigrafisch genau bestimmbaren und daher räumlich fest eingegrenzten Bereich stammen und oft von hohem Materialwert (Münzen, [Edel-]Metallgefäße, Waffen, Barren etc.) sind.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">M. K. H. Eggert, Prähistorische Archäologie. Konzepte und Methoden. Unter Mitarbeit von Nils Müller-Scheeßel und Stefanie Samida, UTB Archäologie 2092 4(Tübingen 2012) 78</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-9"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-10"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-11"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-12"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-13"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-9">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Glasdepots</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-8"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q164099"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q164099"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-10">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Keramikdepots</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-8"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q164099"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q164099"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-11">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Metalldepots</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-8"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q164099"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q164099"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-12">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Münzdepots</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-8"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q164099"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q164099"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-13">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Steindepots</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-8"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q164099"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q164099"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-14">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Metallfunde</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-7"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300011055"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300011055"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-15">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">unidentifizierte Einzelfunde</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-7"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/mda_obj/concepts/97484"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/mda_obj/concepts/97484"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-16">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Befunde</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-1"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300264549"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300264549"/>
+	<skos:definition xml:lang="de">Jedes archäologische, unbewegliche Objekt, das von Menschenhand geschaffen beziehungsweise modifiziert wurde oder mit menschlichen Aktivitäte in Verbindung gebracht werden kann.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">C. Renfrew – P. G. Bahn, Archaeology. Theories, Methods and Practice 3(London 2000) 567</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-17"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-21"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-38"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-56"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-76"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-93"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-94"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-133"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-143"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-17">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">agrarwirtschaftliche Features</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-16"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300004898"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300004898"/>
+	<skos:definition xml:lang="de">Sämtliche Befunde, die im Zusammenhang mit der (im weitesten Sinne gefassten) Landwirtschaft (und einschließlich der Forstwirtschaft) stehen und demnach eine Rolle in jeglicher Form der Bearbeitung des Bodens haben, um die Möglichkeiten zum Bezug von auf biologischen Wege geschaffenene Produkten (z.B. Feldfrüchte oder Tieren) zu erhalten, um dem übergeordneten Ziel der Bereitstellung von Nahrung und anderen Produkten gerecht zu werden.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">D. R. Harris – D. Q. Fuller, Agriculture: Definition and Overview, in: C. Smith (Hrsg.), Encyclopedia of Global Archaeology (New York 2014) 104–113, https://doi.org/10.1007/978-1-4419-0465-2_64 (2021-03-13)</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-18"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-19"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-20"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-18">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Darren</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-17"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68580"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68580"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-19">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Gärten</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-17"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q1107656"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q1107656"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-20">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Meierein</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-17"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q477195"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q477195"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-21">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">fortifikatorische Features</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-16"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300006888"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300006888"/>
+	<skos:definition xml:lang="de">Alle Arten von Features mit Defensivfunktion, die über eine hohe Variabilität verfügen können, wobei es sich sowohl um umfassende Bauwerke zur Verteidigung wie auch nur um einzelne Bauwerkabschnitte handeln kann, die Bestandteil einer Anlage sind, die auch über zusätzliche Funktionen verfügen kann (z.B. Kreisgrabenanlagen, Wälle, Burgen, Bastionen, Annäherungshindernisse, Stacheldrahtzäune, Panzersperren etc.).</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">T. Pollard, Fortifications, Archaeology of, in: C. Smith (Hrsg.), Encyclopedia of Global Archaeology (New York 2014) 2851–2863, https://doi.org/10.1007/978-1-4419-0465-2_1367 (2021-03-13); A. M. Scherer, Sperren, Bunker und Stellungen. Österreichs Landesbefestigung im Kalten Krieg (Fokus: Zone 73) (Dissertation Universität Wien Wien 2017), https://doi.org/10.25365/thesis.49755 (2021-04-02); E. Tóth, Die spätrömische Militärarchitektur in Transdanubien, Archaeologiai Értesitö 134/1, 2009, 31–61, https://doi.org/10.1556/archert.134.2009.3 (2021-04-03)</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-26"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-27"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-29"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-31"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-32"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-33"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-34"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-35"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-36"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-37"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-22">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Auxiliarkastelle</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-94"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68870"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68870"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-23">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Barrikaden</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-94"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300262548"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300262548"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-24">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Burgen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-94"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300006891"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300006891"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-25">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">burgi</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-94"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q142085"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q142085"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-26">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">curtes</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-21"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68874"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68874"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-27">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Gräben (fortifikatorisch)</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-21"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300008020"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300008020"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-28">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Kleinkastelle</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-94"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68877"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68877"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-29">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Kreisgrabenanlagen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-21"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q1787688"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q1787688"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-30">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Marschlager</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-94"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68911"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68911"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-31">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Mauern</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-21"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/mda_obj/concepts/96129"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/mda_obj/concepts/96129"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-32">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Stadtmauern</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-21"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300005072"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300005072"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-33">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Toranlagen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-21"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300129523"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300129523"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-34">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Türme</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-21"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300004847"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300004847"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-35">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Wälle</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-21"/>
+	<skos:relatedMatch rdf:resource="https://vocabs.acdh.oeaw.ac.at/iadthesaurus/scheme/concept357"/>
+	<dct:source rdf:resource="https://vocabs.acdh.oeaw.ac.at/iadthesaurus/scheme/concept357"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-36">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Wasserburgen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-21"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q615810"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q615810"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-37">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Wirtschaftshöfe</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-21"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q1401281"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q1401281"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-38">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Funerärstrukturen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-16"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300122208"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300122208"/>
+	<skos:definition xml:lang="de">Alle Funde und Befunde, die im Zusammenhang mit Tod und/oder Bestattungen stehen.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">H. Williams, Introduction. The Archaeology of Death, Memory and Material Culture, in: H. Williams (Hrsg.), Archaeologies of Remembrance. Death and Memory in Past Societies (Boston 2003) 1–24</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-39"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-49"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-51"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-53"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-54"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-55"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-39">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Bestattungsareale</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-38"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69999"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69999"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-40"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-41"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-40">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Friedhöfe</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-39"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300266755"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300266755"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-41">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Gräberfelder</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-39"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300266755"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300266755"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-42">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Inhumationen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-49"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300005907"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300005907"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-43"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-44"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-45"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-43">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Hockerbestattungen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-42"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70031"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70031"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-44">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Sargbestattungen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-42"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70031"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70031"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-45">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Steinplattengräber</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-42"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70071"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70071"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-46">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Kremationen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-49"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300005907"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300005907"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-47"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-48"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-47">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Brandgrubengräber</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-46"/>
+	<skos:relatedMatch rdf:resource="http://thesauri.dainst.org/_fd5bf970"/>
+	<dct:source rdf:resource="http://thesauri.dainst.org/_fd5bf970"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-48">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Brandschüttungsgräber</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-46"/>
+	<skos:relatedMatch rdf:resource="http://thesauri.dainst.org/_d6bec9ab"/>
+	<dct:source rdf:resource="http://thesauri.dainst.org/_d6bec9ab"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-49">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Erdbestattungen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-38"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300005907"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300005907"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-42"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-46"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-50"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-50">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Tierbestattung</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-49"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70019"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70019"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-51">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Grabbauten</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-38"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/159193"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/159193"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-52"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-52">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Grabsteine</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-51"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70083"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70083"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-53">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Hügelgräber</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-38"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70000"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70000"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-54">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Karner</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-38"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70091"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70091"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-55">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Stelen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-38"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300007023"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300007023"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-56">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">industrielle Features</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-16"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300000385"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300000385"/>
+	<skos:definition xml:lang="de">Alle archäologischen Befunde, die mit (auch rudimentären) Technologien und/oder der Verarbeitung und der Fertigung im weitesten Sinne von verschiedensten Produkten zusammenhängen.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">M. Flohr, Economy, Roman, in: C. Smith (Hrsg.), Encyclopedia of Global Archaeology (New York 2014) 2338–2346, https://doi.org/10.1007/978-1-4419-0465-2_1471 (2021-03-13)</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-57"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-62"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-63"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-64"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-65"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-66"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-67"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-68"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-71"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-75"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-57">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Bergwerke</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-56"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300000388"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300000388"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-58"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-59"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-60"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-61"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-58">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Grafitminen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-57"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69150"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69150"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-59">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Pingenfelder</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-57"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300000390"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300000390"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-60">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Steinbrüche</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-57"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300000388"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300000388"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-61">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Stollen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-57"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q58917"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q58917"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-62">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Gießereien</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-56"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69228"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69228"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-63">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Glashütten</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-56"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69091"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69091"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-64">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Halden</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-56"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q2710737"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q2710737"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-65">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Kalkbrennöfen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-56"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300006404"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300006404"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-66">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Kalkgruben</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-56"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69070"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69070"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-67">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Metallverarbeitung</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-56"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/92596"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/92596"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-68">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Mühlen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-56"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69303"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69303"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-69">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Töpferöfen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-84"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69092"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69092"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-70">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Ziegelöfen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-84"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300022989"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300022989"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-71">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Webereien</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-56"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q19984037"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q19984037"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-72">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Schmieden</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-75"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300026026"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300026026"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-73">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Töpfereien</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-75"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300026026"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300026026"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-74"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-74">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Bruchgruben</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-73"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300006310"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300006310"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-75">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Werkstätten</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-56"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69435"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69435"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-72"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-73"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-76">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">infrastrukturelle Features</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-16"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300008553"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300008553"/>
+	<skos:definition xml:lang="de">Befunde, welche in Zusammenhang mit öffentlichen, staatlichen und/oder privaten infrastrukturellen Elementen gebracht werden können. Hierzu zählen etwa Wege, Straßen, Wasserleitungen oder Häfen, also Einrichtugen, die das grundlegende Funktionieren einer Region, speziell in wirtschaftlicher, aber etwa auch in militärischer Hinsicht ermöglichen.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">M. Fasolo, Infrastructure in the Roman World. Roads and Aqueducts, in: C. Smith (Hrsg.), Encyclopedia of Global Archaeology (New York 2014) 3873–3882, https://doi.org/10.1007/978-1-4419-0465-2_1458 (2021-03-13); D. Wilkinson, Towards an Archaeological Theory of Infrastructure, Journal of Archaeological Method and Theory 26/3, 2019, 1216–1241, https://doi.org/10.1007/s10816-018-9410-2 (2020-03-21); Elyachar J. Elyachar, Next Practices. Knowledge, Infrastructure, and Public Goods at the Bottom of the Pyramid, Public Culture 24/1, 2012, 115 (109–129), https://doi.org/10.1215/08992363-1443583 (2021-03-13)</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-77"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-79"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-80"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-81"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-82"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-83"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-84"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-86"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-88"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-77">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Abfalldeponien</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-76"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300000824"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300000824"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-78"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-78">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Schlackenfelder</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-77"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300000832"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300000832"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-79">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Brücken</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-76"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300120693"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300120693"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-80">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Grenzmarkierungen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-76"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300004895"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300004895"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-81">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Häfen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-76"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300008678"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300008678"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-82">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Mautstellen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-76"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q1364150"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q1364150"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-83">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Meilensteine</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-76"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300006973"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300006973"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-84">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Öfen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-76"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300022798"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300022798"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-69"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-70"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-85"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-85">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Backöfen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-84"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300195511"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300195511"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-86">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Straßen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-76"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300122438"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300122438"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-87"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-87">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Wege</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-86"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300008217"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300008217"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-88">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Wasserversorgung</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-76"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300387701"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300387701"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-89"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-90"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-91"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-92"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-89">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Brunnen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-88"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300152327"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300152327"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-90">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Kanalisationen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-88"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300008620"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300008620"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-91">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Wasserleitungen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-88"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300263308"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300263308"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-92">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Zisternen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-88"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300052558"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300052558"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-93">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Inschriftenträger</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-16"/>
+	<skos:relatedMatch rdf:resource="https://gams.uni-graz.at/o:fercan.arch#C.110000"/>
+	<dct:source rdf:resource="https://gams.uni-graz.at/o:fercan.arch#C.110000"/>
+	<skos:definition xml:lang="de">Jedes Objekt, auf dem eine Inschrift angebracht ist.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">W. Eck, Lateinische Epigraphik, in: F. Graf – M. Beard (Hrsg.), Einleitung in die lateinische Philologie, Einleitung in die Altertumswissenschaft (Stuttgart 1997) 92–114, https://doi.org/10.1515/9783110962390.92 (2021-04-03); Schmidt 2015
+M. G. Schmidt, Lateinische Epigraphik. Eine Einführung ³(Darmstadt 2015);</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-94">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">militärische Features</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-16"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/133660"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/133660"/>
+	<skos:definition xml:lang="de">Alle Befunde, bei denen es sich im weitesten Sinne um militärisch benutzte Anlagen handelt und die für Unterbringung sowie Versorgung und Instandhaltung von Truppen und Material sowie auch zur Überwachung bestimmter Gebiete dienen konnten.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">R. H. Jones, What is a Roman Camp?, in: N. Hodgson – P. T. Bidwell – J. Schachtmann (Hrsg.), Limes XXI. Proceedings of the 21st International Congress of Roman Frontier Studies (Limes Congress), held at Newcastle upon Tyne in August 2009 25, Archaeopress Roman Archaeology 25 (Oxford 2017) 521–530; N. Hanel, Military Camps, Canabae, and Vici. The Archaeological Evidence, in: P. Erdkamp (Hrsg.), A Companion to the Roman Army, Blackwell Companions to the Ancient World. Ancient History (Malden, Oxford 2007) 395–416; 
+E. Tóth, Die spätrömische Militärarchitektur in Transdanubien, Archaeologiai Értesitö 134/1, 2009, 31–61, https://doi.org/10.1556/archert.134.2009.3 (2021-04-03);</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-22"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-23"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-24"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-25"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-28"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-30"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-95"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-95">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Kasernen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-94"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68894"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68894"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-96">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Siedlungen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-16"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300008347"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300008347"/>
+	<skos:definition xml:lang="de">Jeder geografisch zu verortende Bereich, dessen Wahl die Berücksichtigung bestimmter Standortfaktoren zu Grunde liegt. Der Bereich war über einen bestimmten Zeitraum belegt und weist archäologische Befunde in Form einer Bebauung auf, die in Zusammenhang mit einer Wohnfunktionen gebracht werden kann und gegebenenfalls auch zu Wirtschaftszwecken errichtet wurde. Eine Siedlung kann über unterschiedliche Funktionen sowie Rechtsstellungen verfügen.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">H.-P. Kuhnen, Siedlungsform, in: H. Cancik – H. Schneider – M. Landfester (Hrsg.), Der Neue Pauly Online. Antike. Rezeptions- und Wissenschaftsgeschichte. (2006), https://doi.org/10.1163/1574-9347_dnp_e1112220 (2021-04-02); H. Jäger – H. Jankuhn, Besiedlung, Germanische Altertumskunde Online. Kulturgeschichte bis ins Frühmittelalter – Archäologie, Geschichte, Philologie, 2010, https://www.degruyter.com/document/database/GAO/entry/RGA_530/html (2021-04-02)</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-97"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-100"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-101"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-104"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-105"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-106"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-111"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-112"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-121"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-125"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-128"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-130"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-131"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-132"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-97">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Gebäude</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70336"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70336"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-98"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-99"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-98">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Badegebäude</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-97"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300007346"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300007346"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-99">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Keller</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-97"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70341"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70341"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-100">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Höhensiedlungen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300008033"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300008033"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-101">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">institutionelle Bauwerke</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300132384"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300132384"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-102"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-103"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-102">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Krankenhäuser</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-101"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q16917"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q16917"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-103">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Hospiz</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-101"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300132384"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300132384"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-104">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Konzentrationslager</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300000277"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300000277"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-105">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Kriegsgefangenenlager</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300380313"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300380313"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-106">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">repräsentative Bauwerke</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300008065"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300008065"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-107"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-108"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-109"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-110"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-107">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Ansitze</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-106"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q569879"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q569879"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-108">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Anwesen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-106"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300417368"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300417368"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-109">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Edelsitz</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-106"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q14635055"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q14635055"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-110">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Schlösser</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-106"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300005567"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300005567"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-111">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Ruinen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300008057"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300008057"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-112">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">rurale Siedlungen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q10354598"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q10354598"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-113"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-114"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-115"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-116"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-117"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-118"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-119"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-120"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-113">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Bauernhöfe</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-112"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300000206"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300000206"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-114">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Dörfer</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-112"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300008372"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300008372"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-115">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Gasthöfe</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-112"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q256020"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q256020"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-116">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Gehöfte</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-112"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q15975450"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q15975450"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-117">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Märkte</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-112"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q562061"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q562061"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-118">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">villae rusticae</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-112"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300005518"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300005518"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-119">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Wehrhöfe</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-112"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68928"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68928"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-120">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Winzerhöfe</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-112"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q156362"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q156362"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-121">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Unterstände</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300007688"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300007688"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-122"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-123"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-124"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-122">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Abris</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-121"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q1149405"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q1149405"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-123">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Freilandstationen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-121"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q17540983"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q17540983"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-124">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Höhlen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-121"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70384"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70384"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-125">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">urbane Siedlungen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q7900166"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q7900166"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-126"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-127"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-126">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">municipia</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-125"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300008394"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300008394"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-127">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Städte</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-125"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300008389"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300008389"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-128">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Veranstaltungsbauten</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300132484"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300132484"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-129"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-129">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Amphitheater</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-128"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300007128"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300007128"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-130">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Viereckschanze</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300389859"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300389859"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-131">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Wüstungen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300008542"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300008542"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-132">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">sonstige Siedlungen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-96"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300008347"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300008347"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-133">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">sonstige Features</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-16"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70306"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70306"/>
+	<skos:definition xml:lang="de">Funde und Befunde, die sich, meistens in Ermangelung weiterführender Informationen, keiner anderen Katergorie zuordnen lassen.</skos:definition>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-134"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-135"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-136"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-137"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-140"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-141"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-142"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-134">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Erdställe</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-133"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q1325315"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q1325315"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-135">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Gräben (sonstige)</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-133"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300006178"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300006178"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-136">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Gruben</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-133"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70398"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70398"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-137">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">offene Bereiche</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-133"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300139081"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300139081"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-138"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-139"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-138">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Vogeltennen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-137"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q15853072"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q15853072"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-139">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Schlachtfelder</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-137"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300000835"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300000835"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-140">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Richtstätten</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-133"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68728"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68728"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-141">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Spolien</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-133"/>
+	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q972534"/>
+	<dct:source rdf:resource="https://www.wikidata.org/wiki/Q972534"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-142">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Steinsetzungen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-133"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70194"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70194"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-143">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">zeremonielle Features</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-16"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300263489"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300263489"/>
+	<skos:definition xml:lang="de">Alle Befunde, die in Verbindung mit der Ausübung jeglicher Art von Zeremonie gebracht werden können. Solche Zeremonien können über verschiedene sakrale oder profane Ursachen verfügen, etwa das Gedenken an bestimmte Personen, politische Veranstaltungen oder religiöse Feste.</skos:definition>
+	<dct:bibliographicCitation xml:lang="de">G. Woolf, Ritual Traditions of Non-Mediterranean Europe, in: J. Rüpke – R. Raja (Hrsg.), A Companion to the Archaeology of Religion in the Ancient World, Blackwell Companions to the Ancient World. Ancient History (Oxford 2015) 463–477, https://doi.org/10.1002/9781118886809.ch35 (2021-04-02); A. Hultgård, Religion, Germanische Altertumskunde Online. Kulturgeschichte bis ins Frühmittelalter – Archäologie, Geschichte, Philologie, 2010, https://www.degruyter.com/document/database/GAO/entry/RGA_4615/html (2021-04-02); C. Frateantonio – Egelhaaf-Gaiser – Ulrike, Heiligtum, in: H. Cancik – H. Schneider – M. Landfester (Hrsg.), Der Neue Pauly Online. Antike. Rezeptions- und Wissenschaftsgeschichte. (2006), https://doi.org/10.1163/1574-9347_dnp_e505560 (2021-04-02)</dct:bibliographicCitation>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-144"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-145"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-147"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-148"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-149"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-144">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Heiligtümer</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-143"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300120364"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300120364"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-145">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Kirchen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-143"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300007466"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300007466"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-146"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-146">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Wehrkirchen</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-145"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300007466"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300007466"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-147">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Klöster</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-143"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300000641"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300000641"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-148">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Pfarrhöfe</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-143"/>
+	<skos:relatedMatch rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70815"/>
+	<dct:source rdf:resource="http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70815"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-149">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Schreine</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-143"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300120364"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300120364"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:narrower rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-150"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://rrl.univie.ac.at/RRLN-CV-concept-150">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:prefLabel xml:lang="de">Bildstöcke</skos:prefLabel>
+	<skos:broader rdf:resource="https://rrl.univie.ac.at/RRLN-CV-concept-149"/>
+	<skos:relatedMatch rdf:resource="http://vocab.getty.edu/page/aat/300007558"/>
+	<dct:source rdf:resource="http://vocab.getty.edu/page/aat/300007558"/>
+	<dct:creator rdf:resource="https://orcid.org/0000-0002-4481-6234"/>
+	<skos:inScheme rdf:resource="https://rrl.univie.ac.at"/>
+</rdf:Description>
+
+</rdf:RDF>

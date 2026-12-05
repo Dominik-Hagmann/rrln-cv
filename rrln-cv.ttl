@@ -1,0 +1,1412 @@
+@prefix cc: <http://creativecommons.org/ns#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix rrln: <https://rrl.univie.ac.at/RRLN-CV-> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+rrln:concept-10 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q164099> ;
+    skos:broader rrln:concept-8 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Keramikdepots"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q164099> .
+
+rrln:concept-100 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300008033> ;
+    skos:broader rrln:concept-96 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Höhensiedlungen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300008033> .
+
+rrln:concept-102 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q16917> ;
+    skos:broader rrln:concept-101 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Krankenhäuser"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q16917> .
+
+rrln:concept-103 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300132384> ;
+    skos:broader rrln:concept-101 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Hospiz"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300132384> .
+
+rrln:concept-104 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300000277> ;
+    skos:broader rrln:concept-96 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Konzentrationslager"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300000277> .
+
+rrln:concept-105 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300380313> ;
+    skos:broader rrln:concept-96 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Kriegsgefangenenlager"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300380313> .
+
+rrln:concept-107 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q569879> ;
+    skos:broader rrln:concept-106 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Ansitze"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q569879> .
+
+rrln:concept-108 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300417368> ;
+    skos:broader rrln:concept-106 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Anwesen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300417368> .
+
+rrln:concept-109 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q14635055> ;
+    skos:broader rrln:concept-106 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Edelsitz"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q14635055> .
+
+rrln:concept-11 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q164099> ;
+    skos:broader rrln:concept-8 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Metalldepots"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q164099> .
+
+rrln:concept-110 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300005567> ;
+    skos:broader rrln:concept-106 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Schlösser"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300005567> .
+
+rrln:concept-111 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300008057> ;
+    skos:broader rrln:concept-96 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Ruinen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300008057> .
+
+rrln:concept-113 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300000206> ;
+    skos:broader rrln:concept-112 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Bauernhöfe"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300000206> .
+
+rrln:concept-114 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300008372> ;
+    skos:broader rrln:concept-112 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Dörfer"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300008372> .
+
+rrln:concept-115 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q256020> ;
+    skos:broader rrln:concept-112 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Gasthöfe"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q256020> .
+
+rrln:concept-116 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q15975450> ;
+    skos:broader rrln:concept-112 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Gehöfte"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q15975450> .
+
+rrln:concept-117 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q562061> ;
+    skos:broader rrln:concept-112 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Märkte"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q562061> .
+
+rrln:concept-118 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300005518> ;
+    skos:broader rrln:concept-112 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "villae rusticae"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300005518> .
+
+rrln:concept-119 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68928> ;
+    skos:broader rrln:concept-112 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Wehrhöfe"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68928> .
+
+rrln:concept-12 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q164099> ;
+    skos:broader rrln:concept-8 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Münzdepots"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q164099> .
+
+rrln:concept-120 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q156362> ;
+    skos:broader rrln:concept-112 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Winzerhöfe"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q156362> .
+
+rrln:concept-122 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q1149405> ;
+    skos:broader rrln:concept-121 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Abris"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q1149405> .
+
+rrln:concept-123 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q17540983> ;
+    skos:broader rrln:concept-121 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Freilandstationen"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q17540983> .
+
+rrln:concept-124 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70384> ;
+    skos:broader rrln:concept-121 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Höhlen"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70384> .
+
+rrln:concept-126 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300008394> ;
+    skos:broader rrln:concept-125 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "municipia"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300008394> .
+
+rrln:concept-127 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300008389> ;
+    skos:broader rrln:concept-125 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Städte"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300008389> .
+
+rrln:concept-129 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300007128> ;
+    skos:broader rrln:concept-128 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Amphitheater"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300007128> .
+
+rrln:concept-13 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q164099> ;
+    skos:broader rrln:concept-8 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Steindepots"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q164099> .
+
+rrln:concept-130 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300389859> ;
+    skos:broader rrln:concept-96 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Viereckschanze"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300389859> .
+
+rrln:concept-131 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300008542> ;
+    skos:broader rrln:concept-96 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Wüstungen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300008542> .
+
+rrln:concept-132 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300008347> ;
+    skos:broader rrln:concept-96 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "sonstige Siedlungen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300008347> .
+
+rrln:concept-134 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q1325315> ;
+    skos:broader rrln:concept-133 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Erdställe"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q1325315> .
+
+rrln:concept-135 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300006178> ;
+    skos:broader rrln:concept-133 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Gräben (sonstige)"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300006178> .
+
+rrln:concept-136 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70398> ;
+    skos:broader rrln:concept-133 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Gruben"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70398> .
+
+rrln:concept-138 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q15853072> ;
+    skos:broader rrln:concept-137 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Vogeltennen"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q15853072> .
+
+rrln:concept-139 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300000835> ;
+    skos:broader rrln:concept-137 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Schlachtfelder"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300000835> .
+
+rrln:concept-14 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300011055> ;
+    skos:broader rrln:concept-7 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Metallfunde"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300011055> .
+
+rrln:concept-140 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68728> ;
+    skos:broader rrln:concept-133 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Richtstätten"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68728> .
+
+rrln:concept-141 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q972534> ;
+    skos:broader rrln:concept-133 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Spolien"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q972534> .
+
+rrln:concept-142 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70194> ;
+    skos:broader rrln:concept-133 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Steinsetzungen"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70194> .
+
+rrln:concept-144 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300120364> ;
+    skos:broader rrln:concept-143 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Heiligtümer"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300120364> .
+
+rrln:concept-146 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300007466> ;
+    skos:broader rrln:concept-145 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Wehrkirchen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300007466> .
+
+rrln:concept-147 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300000641> ;
+    skos:broader rrln:concept-143 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Klöster"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300000641> .
+
+rrln:concept-148 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70815> ;
+    skos:broader rrln:concept-143 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Pfarrhöfe"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70815> .
+
+rrln:concept-15 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/mda_obj/concepts/97484> ;
+    skos:broader rrln:concept-7 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "unidentifizierte Einzelfunde"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/mda_obj/concepts/97484> .
+
+rrln:concept-150 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300007558> ;
+    skos:broader rrln:concept-149 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Bildstöcke"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300007558> .
+
+rrln:concept-18 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68580> ;
+    skos:broader rrln:concept-17 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Darren"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68580> .
+
+rrln:concept-19 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q1107656> ;
+    skos:broader rrln:concept-17 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Gärten"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q1107656> .
+
+rrln:concept-2 a skos:Concept ;
+    dct:bibliographicCitation "L. Meskell – R. W. Preucel (Hrsg.), A Companion to Social Archaeology (Oxford 2007) 235 (230–254), https://doi.org/10.1002/9780470693605.ch10 (2021-01-09)"@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q7884788> ;
+    skos:altLabel "Toponyme; Ortsnamen; Flurnamen"@de ;
+    skos:definition "Die namentliche Bezeichnung für einen bestimmten Punkt oder Bereich im Raum; vgl. E. Blake, Space, Spatiality, and Archaeology."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Geonamen"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q7884788> ;
+    skos:topConceptOf <https://rrl.univie.ac.at> .
+
+rrln:concept-20 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q477195> ;
+    skos:broader rrln:concept-17 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Meierein"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q477195> .
+
+rrln:concept-22 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68870> ;
+    skos:broader rrln:concept-94 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Auxiliarkastelle"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68870> .
+
+rrln:concept-23 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300262548> ;
+    skos:broader rrln:concept-94 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Barrikaden"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300262548> .
+
+rrln:concept-24 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300006891> ;
+    skos:broader rrln:concept-94 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Burgen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300006891> .
+
+rrln:concept-25 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q142085> ;
+    skos:broader rrln:concept-94 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "burgi"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q142085> .
+
+rrln:concept-26 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68874> ;
+    skos:broader rrln:concept-21 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "curtes"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68874> .
+
+rrln:concept-27 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300008020> ;
+    skos:broader rrln:concept-21 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Gräben (fortifikatorisch)"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300008020> .
+
+rrln:concept-28 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68877> ;
+    skos:broader rrln:concept-94 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Kleinkastelle"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68877> .
+
+rrln:concept-29 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q1787688> ;
+    skos:broader rrln:concept-21 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Kreisgrabenanlagen"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q1787688> .
+
+rrln:concept-30 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68911> ;
+    skos:broader rrln:concept-94 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Marschlager"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68911> .
+
+rrln:concept-31 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/mda_obj/concepts/96129> ;
+    skos:broader rrln:concept-21 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Mauern"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/mda_obj/concepts/96129> .
+
+rrln:concept-32 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300005072> ;
+    skos:broader rrln:concept-21 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Stadtmauern"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300005072> .
+
+rrln:concept-33 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300129523> ;
+    skos:broader rrln:concept-21 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Toranlagen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300129523> .
+
+rrln:concept-34 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300004847> ;
+    skos:broader rrln:concept-21 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Türme"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300004847> .
+
+rrln:concept-35 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://vocabs.acdh.oeaw.ac.at/iadthesaurus/scheme/concept357> ;
+    skos:broader rrln:concept-21 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Wälle"@de ;
+    skos:relatedMatch <https://vocabs.acdh.oeaw.ac.at/iadthesaurus/scheme/concept357> .
+
+rrln:concept-36 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q615810> ;
+    skos:broader rrln:concept-21 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Wasserburgen"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q615810> .
+
+rrln:concept-37 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q1401281> ;
+    skos:broader rrln:concept-21 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Wirtschaftshöfe"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q1401281> .
+
+rrln:concept-4 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q372934> ;
+    skos:broader rrln:concept-3 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Findlinge"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q372934> .
+
+rrln:concept-40 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300266755> ;
+    skos:broader rrln:concept-39 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Friedhöfe"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300266755> .
+
+rrln:concept-41 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300266755> ;
+    skos:broader rrln:concept-39 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Gräberfelder"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300266755> .
+
+rrln:concept-43 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70031> ;
+    skos:broader rrln:concept-42 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Hockerbestattungen"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70031> .
+
+rrln:concept-44 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70031> ;
+    skos:broader rrln:concept-42 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Sargbestattungen"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70031> .
+
+rrln:concept-45 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70071> ;
+    skos:broader rrln:concept-42 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Steinplattengräber"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70071> .
+
+rrln:concept-47 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://thesauri.dainst.org/_fd5bf970> ;
+    skos:broader rrln:concept-46 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Brandgrubengräber"@de ;
+    skos:relatedMatch <http://thesauri.dainst.org/_fd5bf970> .
+
+rrln:concept-48 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://thesauri.dainst.org/_d6bec9ab> ;
+    skos:broader rrln:concept-46 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Brandschüttungsgräber"@de ;
+    skos:relatedMatch <http://thesauri.dainst.org/_d6bec9ab> .
+
+rrln:concept-5 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q531953> ;
+    skos:broader rrln:concept-3 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "geologischer Aufschluss"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q531953> .
+
+rrln:concept-50 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70019> ;
+    skos:broader rrln:concept-49 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Tierbestattung"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70019> .
+
+rrln:concept-52 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70083> ;
+    skos:broader rrln:concept-51 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Grabsteine"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70083> .
+
+rrln:concept-53 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70000> ;
+    skos:broader rrln:concept-38 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Hügelgräber"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70000> .
+
+rrln:concept-54 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70091> ;
+    skos:broader rrln:concept-38 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Karner"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70091> .
+
+rrln:concept-55 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300007023> ;
+    skos:broader rrln:concept-38 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Stelen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300007023> .
+
+rrln:concept-58 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69150> ;
+    skos:broader rrln:concept-57 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Grafitminen"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69150> .
+
+rrln:concept-59 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300000390> ;
+    skos:broader rrln:concept-57 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Pingenfelder"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300000390> .
+
+rrln:concept-60 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300000388> ;
+    skos:broader rrln:concept-57 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Steinbrüche"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300000388> .
+
+rrln:concept-61 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q58917> ;
+    skos:broader rrln:concept-57 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Stollen"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q58917> .
+
+rrln:concept-62 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69228> ;
+    skos:broader rrln:concept-56 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Gießereien"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69228> .
+
+rrln:concept-63 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69091> ;
+    skos:broader rrln:concept-56 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Glashütten"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69091> .
+
+rrln:concept-64 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q2710737> ;
+    skos:broader rrln:concept-56 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Halden"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q2710737> .
+
+rrln:concept-65 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300006404> ;
+    skos:broader rrln:concept-56 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Kalkbrennöfen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300006404> .
+
+rrln:concept-66 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69070> ;
+    skos:broader rrln:concept-56 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Kalkgruben"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69070> .
+
+rrln:concept-67 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/92596> ;
+    skos:broader rrln:concept-56 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Metallverarbeitung"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/92596> .
+
+rrln:concept-68 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69303> ;
+    skos:broader rrln:concept-56 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Mühlen"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69303> .
+
+rrln:concept-69 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69092> ;
+    skos:broader rrln:concept-84 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Töpferöfen"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69092> .
+
+rrln:concept-70 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300022989> ;
+    skos:broader rrln:concept-84 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Ziegelöfen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300022989> .
+
+rrln:concept-71 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q19984037> ;
+    skos:broader rrln:concept-56 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Webereien"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q19984037> .
+
+rrln:concept-72 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300026026> ;
+    skos:broader rrln:concept-75 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Schmieden"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300026026> .
+
+rrln:concept-74 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300006310> ;
+    skos:broader rrln:concept-73 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Bruchgruben"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300006310> .
+
+rrln:concept-78 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300000832> ;
+    skos:broader rrln:concept-77 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Schlackenfelder"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300000832> .
+
+rrln:concept-79 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300120693> ;
+    skos:broader rrln:concept-76 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Brücken"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300120693> .
+
+rrln:concept-80 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300004895> ;
+    skos:broader rrln:concept-76 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Grenzmarkierungen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300004895> .
+
+rrln:concept-81 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300008678> ;
+    skos:broader rrln:concept-76 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Häfen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300008678> .
+
+rrln:concept-82 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q1364150> ;
+    skos:broader rrln:concept-76 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Mautstellen"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q1364150> .
+
+rrln:concept-83 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300006973> ;
+    skos:broader rrln:concept-76 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Meilensteine"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300006973> .
+
+rrln:concept-85 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300195511> ;
+    skos:broader rrln:concept-84 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Backöfen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300195511> .
+
+rrln:concept-87 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300008217> ;
+    skos:broader rrln:concept-86 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Wege"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300008217> .
+
+rrln:concept-89 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300152327> ;
+    skos:broader rrln:concept-88 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Brunnen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300152327> .
+
+rrln:concept-9 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q164099> ;
+    skos:broader rrln:concept-8 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Glasdepots"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q164099> .
+
+rrln:concept-90 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300008620> ;
+    skos:broader rrln:concept-88 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Kanalisationen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300008620> .
+
+rrln:concept-91 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300263308> ;
+    skos:broader rrln:concept-88 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Wasserleitungen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300263308> .
+
+rrln:concept-92 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300052558> ;
+    skos:broader rrln:concept-88 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Zisternen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300052558> .
+
+rrln:concept-93 a skos:Concept ;
+    dct:bibliographicCitation """W. Eck, Lateinische Epigraphik, in: F. Graf – M. Beard (Hrsg.), Einleitung in die lateinische Philologie, Einleitung in die Altertumswissenschaft (Stuttgart 1997) 92–114, https://doi.org/10.1515/9783110962390.92 (2021-04-03); Schmidt 2015
+M. G. Schmidt, Lateinische Epigraphik. Eine Einführung ³(Darmstadt 2015);"""@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://gams.uni-graz.at/o:fercan.arch#C.110000> ;
+    skos:broader rrln:concept-16 ;
+    skos:definition "Jedes Objekt, auf dem eine Inschrift angebracht ist."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Inschriftenträger"@de ;
+    skos:relatedMatch <https://gams.uni-graz.at/o:fercan.arch#C.110000> .
+
+rrln:concept-95 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68894> ;
+    skos:broader rrln:concept-94 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Kasernen"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/68894> .
+
+rrln:concept-98 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300007346> ;
+    skos:broader rrln:concept-97 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Badegebäude"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300007346> .
+
+rrln:concept-99 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70341> ;
+    skos:broader rrln:concept-97 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:prefLabel "Keller"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70341> .
+
+rrln:concept-128 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300132484> ;
+    skos:broader rrln:concept-96 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-129 ;
+    skos:prefLabel "Veranstaltungsbauten"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300132484> .
+
+rrln:concept-145 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300007466> ;
+    skos:broader rrln:concept-143 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-146 ;
+    skos:prefLabel "Kirchen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300007466> .
+
+rrln:concept-149 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300120364> ;
+    skos:broader rrln:concept-143 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-150 ;
+    skos:prefLabel "Schreine"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300120364> .
+
+rrln:concept-51 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/159193> ;
+    skos:broader rrln:concept-38 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-52 ;
+    skos:prefLabel "Grabbauten"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/159193> .
+
+rrln:concept-73 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300026026> ;
+    skos:broader rrln:concept-75 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-74 ;
+    skos:prefLabel "Töpfereien"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300026026> .
+
+rrln:concept-77 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300000824> ;
+    skos:broader rrln:concept-76 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-78 ;
+    skos:prefLabel "Abfalldeponien"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300000824> .
+
+rrln:concept-86 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300122438> ;
+    skos:broader rrln:concept-76 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-87 ;
+    skos:prefLabel "Straßen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300122438> .
+
+rrln:concept-1 a skos:Concept ;
+    dct:bibliographicCitation "E. Blake, Space, Spatiality, and Archaeology, in: L. Meskell – R. W. Preucel (Hrsg.), A Companion to Social Archaeology (Oxford 2007) 235 (230–254), https://doi.org/10.1002/9780470693605.ch10 (2021-01-09)"@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300000809> ;
+    skos:definition "Derjenige Punkt im Untersuchungsraum, an dem ein archäologischer Fund oder Befund jeglicher Art (z.B. Münze, Artefaktfragment, Grube, Mauer etc.) vortet ist."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-16,
+        rrln:concept-6 ;
+    skos:prefLabel "Fundstellen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300000809> ;
+    skos:topConceptOf <https://rrl.univie.ac.at> .
+
+rrln:concept-101 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300132384> ;
+    skos:broader rrln:concept-96 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-102,
+        rrln:concept-103 ;
+    skos:prefLabel "institutionelle Bauwerke"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300132384> .
+
+rrln:concept-125 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q7900166> ;
+    skos:broader rrln:concept-96 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-126,
+        rrln:concept-127 ;
+    skos:prefLabel "urbane Siedlungen"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q7900166> .
+
+rrln:concept-137 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300139081> ;
+    skos:broader rrln:concept-133 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-138,
+        rrln:concept-139 ;
+    skos:prefLabel "offene Bereiche"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300139081> .
+
+rrln:concept-3 a skos:Concept ;
+    dct:bibliographicCitation "Bundesdenkmalamt (BDA), Leitfaden Inventarisation Archäologie, Version 1.1, 2020-09, 33, https://bda.gv.at/publikationen/standards-leitfaeden-richtlinien/ (2020-11-05)"@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q2221905> ;
+    skos:definition "Ein nicht-archäologischer Fund oder Befund an einer geografischen Position im Untersuchungsraum, die jedoch über eine historisch oder forschungsgeschichtliche Bedeutung verfügen."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-4,
+        rrln:concept-5 ;
+    skos:prefLabel "nicht-archäologische Objekte"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q2221905> ;
+    skos:topConceptOf <https://rrl.univie.ac.at> .
+
+rrln:concept-39 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69999> ;
+    skos:broader rrln:concept-38 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-40,
+        rrln:concept-41 ;
+    skos:prefLabel "Bestattungsareale"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69999> .
+
+rrln:concept-46 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300005907> ;
+    skos:broader rrln:concept-49 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-47,
+        rrln:concept-48 ;
+    skos:prefLabel "Kremationen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300005907> .
+
+rrln:concept-6 a skos:Concept ;
+    dct:bibliographicCitation "J. Balme, Artifacts, Overview, in: D. M. Pearsall (Hrsg.), Encyclopedia of Archaeology (San Diego 2008) 509 (508–517), https://doi.org/10.1016/B978-012373962-9.00026-1 (2019-01-04); C. Renfrew – P. G. Bahn, Archaeology. Theories, Methods and Practice 3(London 2000) 565"@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300117126> ;
+    skos:broader rrln:concept-1 ;
+    skos:definition "Jegliches archäologisches und bewegliches Objekt, das direkt von Menschenhand geschaffen beziehungsweise modifiziert wurde oder mit menschlichen Aktivitäten in Verbindung gebracht werden kann."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-7,
+        rrln:concept-8 ;
+    skos:prefLabel "Funde"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300117126> .
+
+rrln:concept-7 a skos:Concept ;
+    dct:bibliographicCitation "K. H. Jacob-Friesen, Grundfragen der Urgeschichtsforschung. Stand und Kritik der Forschung über Rassen, Völker und Kulturen in urgeschichtlicher Zeit, Veröffentlichungen der urgeschichtlichen Abteilung des Provinzial-Museums zu Hannover 1 (Hannover 1928), 92 f. https://doi.org/10.11588/DIGLIT.37608 (2021-03-15); M. K. H. Eggert, Prähistorische Archäologie. Konzepte und Methoden. Unter Mitarbeit von Nils Müller-Scheeßel und Stefanie Samida, UTB Archäologie 2092 4(Tübingen 2012) 54"@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/mda_obj/concepts/95070> ;
+    skos:altLabel "Streufunde"@de ;
+    skos:broader rrln:concept-6 ;
+    skos:definition "Meistens zufällig, etwa im Rahmen von Agrar- oder Sondengeheraktivitäten, erfasste, einzelne oder mehrere, Funde, welche, abgesehen von einer Angabe zum Fundort, in der Regel ohne weitere Dokumentation aus dem archäologischen Befund entfernt und auf diese Weise dekontextualisiert wurden. Sie können Hinweis auf das Vorhandensein weiterer Funde und Befunde im Auffindungsbereich geben. Weiters zählen hierzu auf Streufunde, die, selten, aber nicht auszuschließen, ein Objekt markeieren, das durch zufälligen Verlust in vergangenen Zeiten in den archäologischen Kontext gelangte und als tatsächlich isoliertes Einzelobjekt aufgefunden werden."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-14,
+        rrln:concept-15 ;
+    skos:prefLabel "Einzelfunde"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/mda_obj/concepts/95070> .
+
+rrln:concept-75 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69435> ;
+    skos:broader rrln:concept-56 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-72,
+        rrln:concept-73 ;
+    skos:prefLabel "Werkstätten"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/69435> .
+
+rrln:concept-97 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70336> ;
+    skos:broader rrln:concept-96 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-98,
+        rrln:concept-99 ;
+    skos:prefLabel "Gebäude"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70336> .
+
+rrln:concept-121 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300007688> ;
+    skos:broader rrln:concept-96 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-122,
+        rrln:concept-123,
+        rrln:concept-124 ;
+    skos:prefLabel "Unterstände"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300007688> .
+
+rrln:concept-17 a skos:Concept ;
+    dct:bibliographicCitation "D. R. Harris – D. Q. Fuller, Agriculture: Definition and Overview, in: C. Smith (Hrsg.), Encyclopedia of Global Archaeology (New York 2014) 104–113, https://doi.org/10.1007/978-1-4419-0465-2_64 (2021-03-13)"@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300004898> ;
+    skos:broader rrln:concept-16 ;
+    skos:definition "Sämtliche Befunde, die im Zusammenhang mit der (im weitesten Sinne gefassten) Landwirtschaft (und einschließlich der Forstwirtschaft) stehen und demnach eine Rolle in jeglicher Form der Bearbeitung des Bodens haben, um die Möglichkeiten zum Bezug von auf biologischen Wege geschaffenene Produkten (z.B. Feldfrüchte oder Tieren) zu erhalten, um dem übergeordneten Ziel der Bereitstellung von Nahrung und anderen Produkten gerecht zu werden."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-18,
+        rrln:concept-19,
+        rrln:concept-20 ;
+    skos:prefLabel "agrarwirtschaftliche Features"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300004898> .
+
+rrln:concept-42 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300005907> ;
+    skos:broader rrln:concept-49 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-43,
+        rrln:concept-44,
+        rrln:concept-45 ;
+    skos:prefLabel "Inhumationen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300005907> .
+
+rrln:concept-49 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300005907> ;
+    skos:broader rrln:concept-38 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-42,
+        rrln:concept-46,
+        rrln:concept-50 ;
+    skos:prefLabel "Erdbestattungen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300005907> .
+
+rrln:concept-84 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300022798> ;
+    skos:broader rrln:concept-76 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-69,
+        rrln:concept-70,
+        rrln:concept-85 ;
+    skos:prefLabel "Öfen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300022798> .
+
+rrln:concept-106 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300008065> ;
+    skos:broader rrln:concept-96 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-107,
+        rrln:concept-108,
+        rrln:concept-109,
+        rrln:concept-110 ;
+    skos:prefLabel "repräsentative Bauwerke"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300008065> .
+
+rrln:concept-57 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300000388> ;
+    skos:broader rrln:concept-56 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-58,
+        rrln:concept-59,
+        rrln:concept-60,
+        rrln:concept-61 ;
+    skos:prefLabel "Bergwerke"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300000388> .
+
+rrln:concept-88 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300387701> ;
+    skos:broader rrln:concept-76 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-89,
+        rrln:concept-90,
+        rrln:concept-91,
+        rrln:concept-92 ;
+    skos:prefLabel "Wasserversorgung"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300387701> .
+
+rrln:concept-143 a skos:Concept ;
+    dct:bibliographicCitation "G. Woolf, Ritual Traditions of Non-Mediterranean Europe, in: J. Rüpke – R. Raja (Hrsg.), A Companion to the Archaeology of Religion in the Ancient World, Blackwell Companions to the Ancient World. Ancient History (Oxford 2015) 463–477, https://doi.org/10.1002/9781118886809.ch35 (2021-04-02); A. Hultgård, Religion, Germanische Altertumskunde Online. Kulturgeschichte bis ins Frühmittelalter – Archäologie, Geschichte, Philologie, 2010, https://www.degruyter.com/document/database/GAO/entry/RGA_4615/html (2021-04-02); C. Frateantonio – Egelhaaf-Gaiser – Ulrike, Heiligtum, in: H. Cancik – H. Schneider – M. Landfester (Hrsg.), Der Neue Pauly Online. Antike. Rezeptions- und Wissenschaftsgeschichte. (2006), https://doi.org/10.1163/1574-9347_dnp_e505560 (2021-04-02)"@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300263489> ;
+    skos:broader rrln:concept-16 ;
+    skos:definition "Alle Befunde, die in Verbindung mit der Ausübung jeglicher Art von Zeremonie gebracht werden können. Solche Zeremonien können über verschiedene sakrale oder profane Ursachen verfügen, etwa das Gedenken an bestimmte Personen, politische Veranstaltungen oder religiöse Feste."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-144,
+        rrln:concept-145,
+        rrln:concept-147,
+        rrln:concept-148,
+        rrln:concept-149 ;
+    skos:prefLabel "zeremonielle Features"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300263489> .
+
+rrln:concept-8 a skos:Concept ;
+    dct:bibliographicCitation "M. K. H. Eggert, Prähistorische Archäologie. Konzepte und Methoden. Unter Mitarbeit von Nils Müller-Scheeßel und Stefanie Samida, UTB Archäologie 2092 4(Tübingen 2012) 78"@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/mda_obj/concepts/97498> ;
+    skos:altLabel "Hortfunde; Schatzfunde"@de ;
+    skos:broader rrln:concept-6 ;
+    skos:definition "Aufgrund von verschiedenen Motivationen, z.B. zur Sicherung vor Fremdzugriff, gesammelt abgelegte Funde, die zeitlich wegen ihres Depositionsprozesses zusammengehörig sind und die aus einem stratigrafisch genau bestimmbaren und daher räumlich fest eingegrenzten Bereich stammen und oft von hohem Materialwert (Münzen, [Edel-]Metallgefäße, Waffen, Barren etc.) sind."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-10,
+        rrln:concept-11,
+        rrln:concept-12,
+        rrln:concept-13,
+        rrln:concept-9 ;
+    skos:prefLabel "Depotfunde"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/mda_obj/concepts/97498> .
+
+rrln:concept-38 a skos:Concept ;
+    dct:bibliographicCitation "H. Williams, Introduction. The Archaeology of Death, Memory and Material Culture, in: H. Williams (Hrsg.), Archaeologies of Remembrance. Death and Memory in Past Societies (Boston 2003) 1–24"@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300122208> ;
+    skos:broader rrln:concept-16 ;
+    skos:definition "Alle Funde und Befunde, die im Zusammenhang mit Tod und/oder Bestattungen stehen."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-39,
+        rrln:concept-49,
+        rrln:concept-51,
+        rrln:concept-53,
+        rrln:concept-54,
+        rrln:concept-55 ;
+    skos:prefLabel "Funerärstrukturen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300122208> .
+
+rrln:concept-133 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70306> ;
+    skos:broader rrln:concept-16 ;
+    skos:definition "Funde und Befunde, die sich, meistens in Ermangelung weiterführender Informationen, keiner anderen Katergorie zuordnen lassen."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-134,
+        rrln:concept-135,
+        rrln:concept-136,
+        rrln:concept-137,
+        rrln:concept-140,
+        rrln:concept-141,
+        rrln:concept-142 ;
+    skos:prefLabel "sonstige Features"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70306> .
+
+rrln:concept-94 a skos:Concept ;
+    dct:bibliographicCitation """R. H. Jones, What is a Roman Camp?, in: N. Hodgson – P. T. Bidwell – J. Schachtmann (Hrsg.), Limes XXI. Proceedings of the 21st International Congress of Roman Frontier Studies (Limes Congress), held at Newcastle upon Tyne in August 2009 25, Archaeopress Roman Archaeology 25 (Oxford 2017) 521–530; N. Hanel, Military Camps, Canabae, and Vici. The Archaeological Evidence, in: P. Erdkamp (Hrsg.), A Companion to the Roman Army, Blackwell Companions to the Ancient World. Ancient History (Malden, Oxford 2007) 395–416; 
+E. Tóth, Die spätrömische Militärarchitektur in Transdanubien, Archaeologiai Értesitö 134/1, 2009, 31–61, https://doi.org/10.1556/archert.134.2009.3 (2021-04-03);"""@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/133660> ;
+    skos:broader rrln:concept-16 ;
+    skos:definition "Alle Befunde, bei denen es sich im weitesten Sinne um militärisch benutzte Anlagen handelt und die für Unterbringung sowie Versorgung und Instandhaltung von Truppen und Material sowie auch zur Überwachung bestimmter Gebiete dienen konnten."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-22,
+        rrln:concept-23,
+        rrln:concept-24,
+        rrln:concept-25,
+        rrln:concept-28,
+        rrln:concept-30,
+        rrln:concept-95 ;
+    skos:prefLabel "militärische Features"@de ;
+    skos:relatedMatch <http://purl.org/heritagedata/schemes/eh_tmt2/concepts/133660> .
+
+rrln:concept-112 a skos:Concept ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <https://www.wikidata.org/wiki/Q10354598> ;
+    skos:broader rrln:concept-96 ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-113,
+        rrln:concept-114,
+        rrln:concept-115,
+        rrln:concept-116,
+        rrln:concept-117,
+        rrln:concept-118,
+        rrln:concept-119,
+        rrln:concept-120 ;
+    skos:prefLabel "rurale Siedlungen"@de ;
+    skos:relatedMatch <https://www.wikidata.org/wiki/Q10354598> .
+
+rrln:concept-76 a skos:Concept ;
+    dct:bibliographicCitation "M. Fasolo, Infrastructure in the Roman World. Roads and Aqueducts, in: C. Smith (Hrsg.), Encyclopedia of Global Archaeology (New York 2014) 3873–3882, https://doi.org/10.1007/978-1-4419-0465-2_1458 (2021-03-13); D. Wilkinson, Towards an Archaeological Theory of Infrastructure, Journal of Archaeological Method and Theory 26/3, 2019, 1216–1241, https://doi.org/10.1007/s10816-018-9410-2 (2020-03-21); Elyachar J. Elyachar, Next Practices. Knowledge, Infrastructure, and Public Goods at the Bottom of the Pyramid, Public Culture 24/1, 2012, 115 (109–129), https://doi.org/10.1215/08992363-1443583 (2021-03-13)"@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300008553> ;
+    skos:broader rrln:concept-16 ;
+    skos:definition "Befunde, welche in Zusammenhang mit öffentlichen, staatlichen und/oder privaten infrastrukturellen Elementen gebracht werden können. Hierzu zählen etwa Wege, Straßen, Wasserleitungen oder Häfen, also Einrichtugen, die das grundlegende Funktionieren einer Region, speziell in wirtschaftlicher, aber etwa auch in militärischer Hinsicht ermöglichen."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-77,
+        rrln:concept-79,
+        rrln:concept-80,
+        rrln:concept-81,
+        rrln:concept-82,
+        rrln:concept-83,
+        rrln:concept-84,
+        rrln:concept-86,
+        rrln:concept-88 ;
+    skos:prefLabel "infrastrukturelle Features"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300008553> .
+
+rrln:concept-16 a skos:Concept ;
+    dct:bibliographicCitation "C. Renfrew – P. G. Bahn, Archaeology. Theories, Methods and Practice 3(London 2000) 567"@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300264549> ;
+    skos:broader rrln:concept-1 ;
+    skos:definition "Jedes archäologische, unbewegliche Objekt, das von Menschenhand geschaffen beziehungsweise modifiziert wurde oder mit menschlichen Aktivitäte in Verbindung gebracht werden kann."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-133,
+        rrln:concept-143,
+        rrln:concept-17,
+        rrln:concept-21,
+        rrln:concept-38,
+        rrln:concept-56,
+        rrln:concept-76,
+        rrln:concept-93,
+        rrln:concept-94,
+        rrln:concept-96 ;
+    skos:prefLabel "Befunde"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300264549> .
+
+rrln:concept-21 a skos:Concept ;
+    dct:bibliographicCitation "T. Pollard, Fortifications, Archaeology of, in: C. Smith (Hrsg.), Encyclopedia of Global Archaeology (New York 2014) 2851–2863, https://doi.org/10.1007/978-1-4419-0465-2_1367 (2021-03-13); A. M. Scherer, Sperren, Bunker und Stellungen. Österreichs Landesbefestigung im Kalten Krieg (Fokus: Zone 73) (Dissertation Universität Wien Wien 2017), https://doi.org/10.25365/thesis.49755 (2021-04-02); E. Tóth, Die spätrömische Militärarchitektur in Transdanubien, Archaeologiai Értesitö 134/1, 2009, 31–61, https://doi.org/10.1556/archert.134.2009.3 (2021-04-03)"@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300006888> ;
+    skos:broader rrln:concept-16 ;
+    skos:definition "Alle Arten von Features mit Defensivfunktion, die über eine hohe Variabilität verfügen können, wobei es sich sowohl um umfassende Bauwerke zur Verteidigung wie auch nur um einzelne Bauwerkabschnitte handeln kann, die Bestandteil einer Anlage sind, die auch über zusätzliche Funktionen verfügen kann (z.B. Kreisgrabenanlagen, Wälle, Burgen, Bastionen, Annäherungshindernisse, Stacheldrahtzäune, Panzersperren etc.)."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-26,
+        rrln:concept-27,
+        rrln:concept-29,
+        rrln:concept-31,
+        rrln:concept-32,
+        rrln:concept-33,
+        rrln:concept-34,
+        rrln:concept-35,
+        rrln:concept-36,
+        rrln:concept-37 ;
+    skos:prefLabel "fortifikatorische Features"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300006888> .
+
+rrln:concept-56 a skos:Concept ;
+    dct:bibliographicCitation "M. Flohr, Economy, Roman, in: C. Smith (Hrsg.), Encyclopedia of Global Archaeology (New York 2014) 2338–2346, https://doi.org/10.1007/978-1-4419-0465-2_1471 (2021-03-13)"@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300000385> ;
+    skos:broader rrln:concept-16 ;
+    skos:definition "Alle archäologischen Befunde, die mit (auch rudimentären) Technologien und/oder der Verarbeitung und der Fertigung im weitesten Sinne von verschiedensten Produkten zusammenhängen."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-57,
+        rrln:concept-62,
+        rrln:concept-63,
+        rrln:concept-64,
+        rrln:concept-65,
+        rrln:concept-66,
+        rrln:concept-67,
+        rrln:concept-68,
+        rrln:concept-71,
+        rrln:concept-75 ;
+    skos:prefLabel "industrielle Features"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300000385> .
+
+rrln:concept-96 a skos:Concept ;
+    dct:bibliographicCitation "H.-P. Kuhnen, Siedlungsform, in: H. Cancik – H. Schneider – M. Landfester (Hrsg.), Der Neue Pauly Online. Antike. Rezeptions- und Wissenschaftsgeschichte. (2006), https://doi.org/10.1163/1574-9347_dnp_e1112220 (2021-04-02); H. Jäger – H. Jankuhn, Besiedlung, Germanische Altertumskunde Online. Kulturgeschichte bis ins Frühmittelalter – Archäologie, Geschichte, Philologie, 2010, https://www.degruyter.com/document/database/GAO/entry/RGA_530/html (2021-04-02)"@de ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:source <http://vocab.getty.edu/page/aat/300008347> ;
+    skos:broader rrln:concept-16 ;
+    skos:definition "Jeder geografisch zu verortende Bereich, dessen Wahl die Berücksichtigung bestimmter Standortfaktoren zu Grunde liegt. Der Bereich war über einen bestimmten Zeitraum belegt und weist archäologische Befunde in Form einer Bebauung auf, die in Zusammenhang mit einer Wohnfunktionen gebracht werden kann und gegebenenfalls auch zu Wirtschaftszwecken errichtet wurde. Eine Siedlung kann über unterschiedliche Funktionen sowie Rechtsstellungen verfügen."@de ;
+    skos:inScheme <https://rrl.univie.ac.at> ;
+    skos:narrower rrln:concept-100,
+        rrln:concept-101,
+        rrln:concept-104,
+        rrln:concept-105,
+        rrln:concept-106,
+        rrln:concept-111,
+        rrln:concept-112,
+        rrln:concept-121,
+        rrln:concept-125,
+        rrln:concept-128,
+        rrln:concept-130,
+        rrln:concept-131,
+        rrln:concept-132,
+        rrln:concept-97 ;
+    skos:prefLabel "Siedlungen"@de ;
+    skos:relatedMatch <http://vocab.getty.edu/page/aat/300008347> .
+
+<https://rrl.univie.ac.at> a skos:ConceptScheme ;
+    cc:attributionName "Dominik Hagmann"@de ;
+    cc:attributionURL <https://rrl.univie.ac.at/forschung/rrln/> ;
+    cc:license <http://creativecommons.org/licenses/by/4.0> ;
+    dc:title "A controlled vocabulary of archaeological features in Austria for the PhD project Roman Rural Landscapes in Noricum (RRLN-CV)"@en ;
+    dct:creator <https://orcid.org/0000-0002-4481-6234> ;
+    dct:description "Das kontrollierte Vokabular beruht auf der Fundstellendatenbank des österreichischen Bundesdenkmalamtes (BDA)."@de,
+        "This controlled vocabulary is based on the database of archaeological features maintained by the Austrian Federeal Monuments Authority (Bundesdenkmalamt, BDA)."@en ;
+    dct:language <https://id.loc.gov/vocabulary/iso639-1/de.html> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source <https://doi.org/10.25365/phaidra.321> ;
+    dct:spatial <http://www.geonames.org/2782113/republic-of-austria.html> ;
+    dct:title "Kontrolliertes Vokabular zu archäologischen Befunden in Österreich für das Dissertationsprojekt „Roman Rural Landscapes in Noricum“ (RRLN-CV)"@de ;
+    pav:version "1.0.0"@de ;
+    vann:preferredNamespaceUri "https://rrl.univie.ac.at/RRLN-CV-" ;
+    skos:hasTopConcept rrln:concept-1,
+        rrln:concept-2,
+        rrln:concept-3 .
+

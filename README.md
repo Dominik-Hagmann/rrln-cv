@@ -1,58 +1,27 @@
-# SkoHub Pages
+# Roman Rural Landscapes in Noricum – Controlled Vocabulary (RRLN-CV)
 
-This is an example repository (formerly named `skohub-docker-vocabs`) to show how you can publish your SKOS vocabulary using GitHub infrastructure (Actions and Pages).
+Dominik Hagmann developed RRLN-CV for his doctoral research on rural settlement in northern Noricum. The vocabulary draws on the archaeological inventory of the Austrian Federal Monuments Authority (Bundesdenkmalamt). It contains 150 concepts with German preferred labels. Its three top concepts are *Fundstellen*, *Geonamen* and *nicht-archäologische Objekte*.
 
-Every time a change is made to a vocabulary a GitHub-workflow-action is triggered to publish the most recent vocabulary to the `gh-pages`-branch, which is used by GitHub pages.
-It spins up a Docker container made from [SkoHub Vocabs](https://github.com/hbz/skohub-vocabs).
+**Cite the original publication.** Hagmann, D. (2021). *A Controlled Vocabulary of Archaeological Features in Austria for the PhD Project Roman Rural Landscapes in Noricum (RRLN-CV).* PHAIDRA, University of Vienna. [doi:10.25365/phaidra.321](https://doi.org/10.25365/phaidra.321)
 
-## Usage
+[Browse the vocabulary in SkoHub](https://dominik-hagmann.github.io/rrln-cv/) · [Download the SKOS vocabulary in Turtle](https://raw.githubusercontent.com/Dominik-Hagmann/rrln-cv/main/rrln-cv.ttl) · [Read the paper on the RRLN dataset](https://doi.org/10.5334/johd.129)
 
-If you want to reuse this repo and have your vocabulary automatically pushed und published via GitHub-Pages, follow these steps (and note the [Troubleshooting section](#troubleshooting) below when things don't work as expected):
+## Files and provenance
 
-1. Fork this repo. **Uncheck the box to only fork the main branch**.
-1. Go to "Actions" tab and if not already activated, activate GitHub Actions.
-1. Go to "Settings", navigate to the "Pages" setting and select `gh-pages` as the branch your site is being built from. 
-1. Go back to the main page of your repo and click the little gear icon in the top right of the "About" section. Check the box at "Use your GitHub Pages website".
-1. Add a commit to the main branch and your vocabulary will be automatically published (sometimes it takes a little to see the changes, remember to do some hard refreshing).
+| File | Contents |
+| --- | --- |
+| [Excel workbook](sources/RRLN_CONTROLLED_VOCABULARY.xlsx) | Author’s copy, version 1.0.0. Its size matches the 66,914 bytes registered for the PHAIDRA deposit. A repository checksum was unavailable for comparison. |
+| [RDF/XML export](sources/RRLN_CONTROLLED_VOCABULARY-2021-04-03.rdf) | Original SKOS export dated 3 April 2021, version 1.0.0. |
+| [Turtle edition](rrln-cv.ttl) | Browser edition derived from the April RDF/XML. It retains all 150 concept identifiers and every statement about the concepts, including German labels, hierarchy, definitions, citations and external mappings. |
 
-Any issues? Please open up a issue [here](https://github.com/skohub-io/skohub-pages/issues)
+The Turtle edition adjusts metadata for the vocabulary as a whole. It identifies the original English title and description as English, adds German translations, expands the Creative Commons property names, and records the licence, PHAIDRA DOI and namespace explicitly. The source export gives 32 March 2021 for both creation and modification. The Turtle edition omits those two dates. The original workbook and RDF/XML preserve the historical metadata.
 
-## Custom Domain
+## Concept identifiers
 
-If you want to host your vocabularies under your GitHub pages domain (so no W3 perma-id or purl.org redirect), you have to provide that domain in the [`config.yaml`](./config.yaml).
+The browser displays the 2021 concept URIs and provides HTML and JSON-LD for each concept. For example, `https://rrl.univie.ac.at/RRLN-CV-concept-16` identifies *Befunde* in the April export. The original hostname was unavailable when this edition was prepared. Use the SkoHub browser to retrieve the record.
 
-Example:
+Earlier working exports assigned some numbers to different concepts. Use the April 2021 release or check the label and hierarchy before joining historical records by number. External links marked `skos:relatedMatch` express an associative mapping.
 
-Your GitHub Pages domain is: `https://skohub-io.github.io/skohub-pages/`
-Then provide `https://skohub-io.github.io/skohub-pages/` as `custom_domain` in your `config.yaml`.
+## Licence
 
-The base of your concept scheme could then be something like: `https://skohub-io.github.io/skohub-pages/colours/`
-
-Notice that this will apply to all your hosted vocabularies.
-
-## Troubleshooting
-
-### There is no `gh-pages` branch to select for GitHub Pages
-
-You probably only forked the main branch.
-You have two options:
-
-- Delete the repo and fork it again, but make sure to uncheck the box to only fork the main branch
-- Make sure the GitHub Action is activated ➡️ Go to "Actions" tab and activate it. After that commit changes to a vocabulary in the main branch. This should trigger the build and create a `gh-pages` branch.
-
-### I push changes, but they seem to have no effect. My vocabulary stays the same
-
-Maybe your GitHub Action is not activated yet.
-Go to the "Actions" tab and activate GitHub Actions for your repository.
-
-### During the build I get an error saying `The requested URL returned error: 403`
-
-You maybe need to update permissions like described here: https://github.com/peaceiris/actions-gh-pages/issues/744
-Go to `Settings` > `Actions` > `General` > `Workflow permissions` and toggle the Read and write permissions.
-
-## CHANGELOG
-
-09.02.2021:
-
-- In an earlier version, there was the .env variable `PATH_PREFIX` set to point to the repository the vocabulary is hosted at. To align with rest of code, this was changed to `BASEURL`.
-- The docker image now also support i18n
+Dominik Hagmann makes the vocabulary available under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). The [SkoHub Pages template](https://github.com/skohub-io/skohub-pages) is distributed under the [Apache License 2.0](LICENSE-SkoHub).
