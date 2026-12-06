@@ -4,9 +4,9 @@ The RRLN-CV was developed in the course of the author’s PhD research on Roman 
 
 At the highest level of the hierarchy, the 150 concepts are grouped under *Fundstellen* (findspots), *Geonamen* (geographical names) and *nicht-archäologische Objekte* (non-archaeological objects). Within *Fundstellen*, finds (*Funde*) are distinguished from archaeological features (*Befunde*). Hoards (*Depotfunde*) are further distinguished by their contents, including glass, pottery and coins. Under *Befunde*, settlements are subdivided into categories such as *rurale Siedlungen* (rural settlements), in which *villae rusticae* are grouped with farmsteads (*Gehöfte*) and villages (*Dörfer*).
 
-Version 1.0.0 was published in 2021 in PHAIDRA, the institutional repository of the University of Vienna. The SKOS edition of 6 December 2026 was prepared from the RDF/XML export of 3 April 2021. The original concept numbers, German preferred labels and hierarchical relationships were retained. Each concept was assigned a URI on GitHub Pages. Its correspondence with the 2021 identifier and the proposed w3id address is recorded in the identifier table. The vocabulary is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Version 1.0.0 was published in 2021 in PHAIDRA, the institutional repository of the University of Vienna. The SKOS edition of 6 December 2026 was prepared from the RDF/XML export of 3 April 2021. The original concept numbers, German preferred labels and hierarchical relationships were retained. The scheme and its 150 concepts are identified by persistent w3id URIs. The corresponding University of Vienna identifiers from the April 2021 edition are recorded in the SKOS data and the identifier table. The vocabulary is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[SkoHub vocabulary](https://dominik-hagmann.github.io/rrln-cv/scheme) · [SKOS/Turtle](rrln-cv.ttl) · [Excel workbook](sources/RRLN_CONTROLLED_VOCABULARY.xlsx) · [Concept identifiers](concept-identifiers.csv)
+[SkoHub vocabulary](https://w3id.org/rrln-cv/) · [SKOS/Turtle](rrln-cv.ttl) · [Excel workbook](sources/RRLN_CONTROLLED_VOCABULARY.xlsx) · [Concept identifiers](concept-identifiers.csv)
 
 ## Archaeological dataset and publications
 

@@ -20,6 +20,24 @@ git -C "$build" init --quiet
 git -C "$build" fetch --quiet --depth=1 https://github.com/skohub-io/skohub-vocabs.git "$revision"
 git -C "$build" checkout --quiet --detach FETCH_HEAD
 
+# w3id redirects to these existing document paths. Use the same mapping in
+# Gatsby's page generator, client navigation and search, preserving the RDF IDs.
+git -C "$build" apply - <<'PATCH'
+diff --git a/src/common.js b/src/common.js
+--- a/src/common.js
++++ b/src/common.js
+@@ -6,4 +6,9 @@
+ const getFilePath = (url, extension, pattern) => {
++  const vocabulary = "https://w3id.org/rrln-cv/"
++  if (url.startsWith(vocabulary)) {
++    const number = url.slice(vocabulary.length)
++    url = number ? `/id/${number}` : "/scheme"
++  }
+   if (!pattern) {
+     pattern = /^https?:\//
+   } else if (pattern.endsWith("/")) {
+PATCH
+
 (
   cd "$build"
   # Upstream's production container also omits its development-only Husky setup.
@@ -37,10 +55,10 @@ cp "$root/rrln-cv.ttl" "$site/"
 touch "$site/.nojekyll"
 test -s "$site/index.html"
 
-# Readers and w3id redirects may still use the original SkoHub document paths.
+# Keep links to the original SkoHub documents working.
 mkdir -p "$site/rrl.univie.ac.at"
 publish_alias() {
-  local current=$1 previous=$2
+  local current=$1 previous=$2 canonical=$3
   local page="/rrln-cv/$current.html"
   test -s "$site/$current.html"
   for format in json jsonld; do
@@ -49,15 +67,15 @@ publish_alias() {
   cat > "$site/$previous.html" <<HTML
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>RRLN-CV</title>
-<link rel="canonical" href="https://dominik-hagmann.github.io/rrln-cv/$current">
+<link rel="canonical" href="$canonical">
 <script>location.replace("$page" + location.search + location.hash)</script>
 <meta http-equiv="refresh" content="0;url=$page">
 </head><body><p><a href="$page">Open the vocabulary record</a></p></body></html>
 HTML
 }
-publish_alias scheme rrl.univie.ac.at
+publish_alias scheme rrl.univie.ac.at "https://w3id.org/rrln-cv/"
 for ((n=1; n<=150; n++)); do
-  publish_alias "id/$n" "rrl.univie.ac.at/RRLN-CV-concept-$n"
+  publish_alias "id/$n" "rrl.univie.ac.at/RRLN-CV-concept-$n" "https://w3id.org/rrln-cv/$n"
 done
 mkdir -p "$(dirname "$output")"
 cp -R "$site" "$output"
