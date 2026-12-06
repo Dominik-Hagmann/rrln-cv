@@ -22,6 +22,7 @@ git -C "$build" checkout --quiet --detach FETCH_HEAD
 
 # w3id redirects to these existing document paths. Use the same mapping in
 # Gatsby's page generator, client navigation and search, preserving the RDF IDs.
+# Include dct:replaces from the Turtle in each scheme and concept JSON-LD record.
 git -C "$build" apply - <<'PATCH'
 diff --git a/src/common.js b/src/common.js
 --- a/src/common.js
@@ -36,6 +37,46 @@ diff --git a/src/common.js b/src/common.js
    if (!pattern) {
      pattern = /^https?:\//
    } else if (pattern.endsWith("/")) {
+diff --git a/src/context.js b/src/context.js
+--- a/src/context.js
++++ b/src/context.js
+@@ -124,2 +124,6 @@ const jsonld = {
+     },
++    replaces: {
++      "@id": "dct:replaces",
++      "@container": "@set",
++    },
+     isReplacedBy: {
+diff --git a/src/queries.js b/src/queries.js
+--- a/src/queries.js
++++ b/src/queries.js
+@@ -131,2 +131,3 @@ module.exports.allConcept = (inScheme, languages) => `
+           deprecated
++          replaces { id }
+           isReplacedBy {
+@@ -169,2 +170,3 @@ module.exports.allConceptScheme = (languages) => `
+           }
++          replaces { id }
+           preferredNamespaceUri
+diff --git a/src/types.js b/src/types.js
+--- a/src/types.js
++++ b/src/types.js
+@@ -3,3 +3,7 @@
+   type License {
+     id: String
++  }
++
++  type IdentifierReference {
++    id: String!
+   }
+@@ -15,2 +19,3 @@ module.exports = (languages) => `
+     title: LanguageMap,
++    replaces: [IdentifierReference],
+     dc_title: LanguageMap,
+@@ -56,2 +61,3 @@ module.exports = (languages) => `
+     deprecated: Boolean,
++    replaces: [IdentifierReference],
+     isReplacedBy: [Concept]
 PATCH
 
 (
