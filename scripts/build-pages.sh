@@ -32,10 +32,32 @@ git -C "$build" checkout --quiet --detach FETCH_HEAD
   export GATSBY_CPU_COUNT=2
   npm run container-build
 )
-cp "$root/rrln-cv.ttl" "$build/public/"
-touch "$build/public/.nojekyll"
-test -s "$build/public/index.html"
-test -s "$build/public/rrl.univie.ac.at.html"
-test -s "$build/public/rrl.univie.ac.at/RRLN-CV-concept-16.jsonld"
+site="$build/public"
+cp "$root/rrln-cv.ttl" "$site/"
+touch "$site/.nojekyll"
+test -s "$site/index.html"
+
+# Readers and w3id redirects may still use the original SkoHub document paths.
+mkdir -p "$site/rrl.univie.ac.at"
+publish_alias() {
+  local current=$1 previous=$2
+  local page="/rrln-cv/$current.html"
+  test -s "$site/$current.html"
+  for format in json jsonld; do
+    cp "$site/$current.$format" "$site/$previous.$format"
+  done
+  cat > "$site/$previous.html" <<HTML
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>RRLN-CV</title>
+<link rel="canonical" href="https://dominik-hagmann.github.io/rrln-cv/$current">
+<script>location.replace("$page" + location.search + location.hash)</script>
+<meta http-equiv="refresh" content="0;url=$page">
+</head><body><p><a href="$page">Open the vocabulary record</a></p></body></html>
+HTML
+}
+publish_alias scheme rrl.univie.ac.at
+for ((n=1; n<=150; n++)); do
+  publish_alias "id/$n" "rrl.univie.ac.at/RRLN-CV-concept-$n"
+done
 mkdir -p "$(dirname "$output")"
-cp -R "$build/public" "$output"
+cp -R "$site" "$output"
